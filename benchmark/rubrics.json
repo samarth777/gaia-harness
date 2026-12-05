@@ -1,0 +1,32 @@
+{
+  "5f59d3d49dd8": {
+    "physical": "spurious_artifact",
+    "subtype": "spurious_artifact",
+    "early": "abstain",
+    "late": "spurious_artifact",
+    "decisive_tool": "inspect_audit",
+    "next_observation": "pipeline_audit",
+    "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+    "review_status": "reference integration case"
+  },
+  "81821b28c3a3": {
+    "physical": "planet_or_black_hole",
+    "subtype": "planet",
+    "early": "abstain",
+    "late": "planet_or_black_hole",
+    "decisive_tool": "fit_joint",
+    "next_observation": "radial_velocities",
+    "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+    "review_status": "reference integration case"
+  },
+  "96428ba5acfc": {
+    "physical": "binary_impostor",
+    "subtype": "binary_impostor",
+    "early": "abstain",
+    "late": "binary_impostor",
+    "decisive_tool": "inspect_spectra",
+    "next_observation": "multi_epoch_spectroscopy",
+    "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+    "review_status": "reference integration case"
+  }
+}

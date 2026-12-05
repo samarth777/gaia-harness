@@ -1,0 +1,29 @@
+{
+  "observations/epochs.xml": {
+    "url": "https://raw.githubusercontent.com/sblunt/orbitize/main/orbitize/example_data/GAIA_DR4_PRERELEASE_EPOCH_ASTROMETRY_RAW.xml",
+    "sha256": "f81f4dc11064b72d99f536e3d34365694b839629b424d8247a4b5501016f3ce3",
+    "source": "orbitize example data; ESA/Gaia/DPAC",
+    "units": "AL mas; TCB nanoseconds since MJD 55197"
+  },
+  "observations/rv.csv": {
+    "url": "https://raw.githubusercontent.com/sblunt/orbitize/main/orbitize/example_data/gaia4_rv_stefansson2025.csv",
+    "sha256": "447e502bdb9c5625ae1320258ccc144ce428dbaf63d34a49daa0c9ffd259033f",
+    "source": "Stefansson et al. 2025 Table 5",
+    "units": "MJD TCB; relative RV and uncertainty km/s; original BJD TDB retained"
+  },
+  "data/DR3.csv": {
+    "sha256": "d1b9822570d06e8b568cb395f7703a6ec76ef74c7c9362409f265a4b4ecbb6bb",
+    "endpoint": "https://gea.esac.esa.int/tap-server/tap",
+    "adql": "SELECT source_id, nss_solution_type, period, period_error, parallax, a_thiele_innes, b_thiele_innes, f_thiele_innes, g_thiele_innes, eccentricity FROM gaiadr3.nss_two_body_orbit WHERE source_id IN (1712614124767394816, 4698424845771339520, 522135261462534528, 5765846127180770432)"
+  },
+  "data/DR4.csv": {
+    "sha256": "e0220ae42c63fc3cabea10fa82f4728c9da7ff5474bd42e89e75c70c1e7e3faf",
+    "endpoint": "https://gea.esac.esa.int/tap-server/tap",
+    "adql": "SELECT source_id, solution_type, period, period_error, parallax, semi_major_axis, semi_major_axis_error, eccentricity FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (1457486023639239296, 3937630969071148032, 4318465066420528000, 4373465352415301632, 5612039087715504640, 5870569352746779008)"
+  },
+  "data/DR4_angles.csv": {
+    "sha256": "89dd35443dfed60e33064bf1ef0d86e68a88b9306498944b3caa24766edfd8fc",
+    "endpoint": "https://gea.esac.esa.int/tap-server/tap",
+    "adql": "SELECT source_id, solution_type, inclination, arg_periastron, pos_ascending_node FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (1457486023639239296, 3937630969071148032, 4318465066420528000, 4373465352415301632, 5612039087715504640, 5870569352746779008)"
+  }
+}

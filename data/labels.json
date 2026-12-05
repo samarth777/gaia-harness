@@ -1,0 +1,92 @@
+{
+  "04593e3559a9": {
+    "name": "Gaia BH2",
+    "reference": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_performance_verification/ssec_dm_bh_two_body_orbit.html",
+    "release": "DR4",
+    "solution_type": "Orbital",
+    "source_id": "5870569352746779008",
+    "subtype": "black_hole",
+    "verdict": "planet_or_black_hole"
+  },
+  "3a729fe70ffd": {
+    "name": "ASOI-53, SB2",
+    "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+    "release": "DR4",
+    "solution_type": "Orbital",
+    "source_id": "3937630969071148032",
+    "subtype": "binary_impostor",
+    "verdict": "binary_impostor"
+  },
+  "5f59d3d49dd8": {
+    "name": "WD 0141-675",
+    "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+    "release": "DR3",
+    "solution_type": "OrbitalTargetedSearch",
+    "source_id": "4698424845771339520",
+    "subtype": "spurious_artifact",
+    "verdict": "spurious_artifact"
+  },
+  "6c0a54b4ac9c": {
+    "name": "Gaia BH1",
+    "reference": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_performance_verification/ssec_dm_bh_two_body_orbit.html",
+    "release": "DR4",
+    "solution_type": "Orbital",
+    "source_id": "4373465352415301632",
+    "subtype": "black_hole",
+    "verdict": "planet_or_black_hole"
+  },
+  "81821b28c3a3": {
+    "name": "Gaia-4 b",
+    "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+    "release": "DR4",
+    "solution_type": "Orbital",
+    "source_id": "1457486023639239296",
+    "subtype": "planet",
+    "verdict": "planet_or_black_hole"
+  },
+  "8346b872ac3a": {
+    "name": "54 Cas",
+    "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+    "release": "DR3",
+    "solution_type": "OrbitalTargetedSearch",
+    "source_id": "522135261462534528",
+    "subtype": "spurious_artifact",
+    "verdict": "spurious_artifact"
+  },
+  "8832b8282697": {
+    "name": "HIP 66074",
+    "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+    "release": "DR3",
+    "solution_type": "OrbitalTargetedSearchValidated",
+    "source_id": "1712614124767394816",
+    "subtype": "spurious_artifact",
+    "verdict": "spurious_artifact"
+  },
+  "96428ba5acfc": {
+    "name": "ASOI-40, SB2",
+    "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+    "release": "DR4",
+    "solution_type": "Orbital",
+    "source_id": "5612039087715504640",
+    "subtype": "binary_impostor",
+    "verdict": "binary_impostor"
+  },
+  "9960a69b754e": {
+    "name": "HIP 64690",
+    "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+    "release": "DR3",
+    "solution_type": "OrbitalTargetedSearch",
+    "source_id": "5765846127180770432",
+    "subtype": "spurious_artifact",
+    "verdict": "spurious_artifact"
+  },
+  "9b792f393eed": {
+    "name": "Gaia BH3",
+    "reference": "https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_performance_verification/ssec_dm_bh_two_body_orbit.html",
+    "release": "DR4",
+    "solution_type": "AstroSpectroSB1",
+    "source_id": "4318465066420528000",
+    "subtype": "black_hole",
+    "verdict": "planet_or_black_hole"
+  }
+}

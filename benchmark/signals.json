@@ -1,0 +1,128 @@
+{
+  "04593e3559a9": {
+    "packet": "04593e3559a9",
+    "release": "DR4",
+    "source_id": "5870569352746779008",
+    "fit": "Orbital",
+    "component": "catalog primary orbit",
+    "group": "DR4/5870569352746779008",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "3a729fe70ffd": {
+    "packet": "3a729fe70ffd",
+    "release": "DR4",
+    "source_id": "3937630969071148032",
+    "fit": "Orbital",
+    "component": "catalog primary orbit",
+    "group": "DR4/3937630969071148032",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "5f59d3d49dd8": {
+    "packet": "5f59d3d49dd8",
+    "release": "DR3",
+    "source_id": "4698424845771339520",
+    "fit": "OrbitalTargetedSearch",
+    "component": "catalog primary orbit",
+    "group": "DR3/4698424845771339520",
+    "holdings": {
+      "pipeline_audit": {
+        "mode": "published finding",
+        "finding": "A processing defect invalidated this specific catalog orbit; the archive team withdrew its orbital interpretation.",
+        "reference": "https://www.cosmos.esa.int/web/gaia/dr3-known-issues",
+        "available_by": "2026-12-05"
+      }
+    },
+    "snapshot_date": "2026-12-05",
+    "split": "development"
+  },
+  "6c0a54b4ac9c": {
+    "packet": "6c0a54b4ac9c",
+    "release": "DR4",
+    "source_id": "4373465352415301632",
+    "fit": "Orbital",
+    "component": "catalog primary orbit",
+    "group": "DR4/4373465352415301632",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "81821b28c3a3": {
+    "packet": "81821b28c3a3",
+    "release": "DR4",
+    "source_id": "1457486023639239296",
+    "fit": "Orbital",
+    "component": "catalog primary orbit",
+    "group": "DR4/1457486023639239296",
+    "holdings": {
+      "radial_velocities": {
+        "mode": "published measurements",
+        "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+        "available_by": "2026-12-05"
+      }
+    },
+    "host_msun": 0.644,
+    "epoch_file": "observations/epochs.xml",
+    "rv_file": "observations/rv.csv",
+    "snapshot_date": "2026-12-05",
+    "split": "development"
+  },
+  "8346b872ac3a": {
+    "packet": "8346b872ac3a",
+    "release": "DR3",
+    "source_id": "522135261462534528",
+    "fit": "OrbitalTargetedSearch",
+    "component": "catalog primary orbit",
+    "group": "DR3/522135261462534528",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "8832b8282697": {
+    "packet": "8832b8282697",
+    "release": "DR3",
+    "source_id": "1712614124767394816",
+    "fit": "OrbitalTargetedSearchValidated",
+    "component": "catalog primary orbit",
+    "group": "DR3/1712614124767394816",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "96428ba5acfc": {
+    "packet": "96428ba5acfc",
+    "release": "DR4",
+    "source_id": "5612039087715504640",
+    "fit": "Orbital",
+    "component": "catalog primary orbit",
+    "group": "DR4/5612039087715504640",
+    "holdings": {
+      "multi_epoch_spectroscopy": {
+        "mode": "published finding",
+        "finding": "Follow-up spectra show two stellar line systems (double-lined).",
+        "reference": "https://doi.org/10.3847/1538-3881/ada9e1",
+        "available_by": "2026-12-05"
+      }
+    },
+    "snapshot_date": "2026-12-05",
+    "split": "development"
+  },
+  "9960a69b754e": {
+    "packet": "9960a69b754e",
+    "release": "DR3",
+    "source_id": "5765846127180770432",
+    "fit": "OrbitalTargetedSearch",
+    "component": "catalog primary orbit",
+    "group": "DR3/5765846127180770432",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  },
+  "9b792f393eed": {
+    "packet": "9b792f393eed",
+    "release": "DR4",
+    "source_id": "4318465066420528000",
+    "fit": "AstroSpectroSB1",
+    "component": "catalog primary orbit",
+    "group": "DR4/4318465066420528000",
+    "holdings": {},
+    "snapshot_date": "2026-12-05"
+  }
+}

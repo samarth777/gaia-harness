@@ -1,0 +1,102 @@
+{
+  "04593e3559a9": {
+    "eccentricity": 0.5197586534848446,
+    "images": {
+      "wobble": "plots/04593e3559a9.png"
+    },
+    "parallax_mas": 0.7868444460081286,
+    "period_days": 1276.858330986178,
+    "period_error_days": 0.6682264,
+    "photocentre_semimajor_mas": 3.6888729501197166
+  },
+  "3a729fe70ffd": {
+    "eccentricity": 0.17514876754181863,
+    "images": {
+      "wobble": "plots/3a729fe70ffd.png"
+    },
+    "parallax_mas": 12.736070190305927,
+    "period_days": 391.1473237379901,
+    "period_error_days": 3.5895693,
+    "photocentre_semimajor_mas": 1.0281582720159517
+  },
+  "5f59d3d49dd8": {
+    "eccentricity": 0.19801153180639194,
+    "images": {
+      "wobble": "plots/5f59d3d49dd8.png"
+    },
+    "parallax_mas": 102.87418193791075,
+    "period_days": 33.65128713366755,
+    "period_error_days": 0.05392808,
+    "photocentre_semimajor_mas": 0.23417901406321934
+  },
+  "6c0a54b4ac9c": {
+    "eccentricity": 0.46579865378271307,
+    "images": {
+      "wobble": "plots/6c0a54b4ac9c.png"
+    },
+    "parallax_mas": 2.0584289088645567,
+    "period_days": 185.33429525683886,
+    "period_error_days": 0.13591634,
+    "photocentre_semimajor_mas": 2.6955690087446462
+  },
+  "81821b28c3a3": {
+    "eccentricity": 0.45236261569343506,
+    "images": {
+      "wobble": "plots/81821b28c3a3.png"
+    },
+    "parallax_mas": 13.62243134887546,
+    "period_days": 581.3163614846218,
+    "period_error_days": 3.4441218,
+    "photocentre_semimajor_mas": 0.2639061478998981
+  },
+  "8346b872ac3a": {
+    "eccentricity": 0.2224638586090458,
+    "images": {
+      "wobble": "plots/8346b872ac3a.png"
+    },
+    "parallax_mas": 37.13694614248421,
+    "period_days": 401.1387421312907,
+    "period_error_days": 11.973039,
+    "photocentre_semimajor_mas": 0.24957011761825715
+  },
+  "8832b8282697": {
+    "eccentricity": 0.4575131308981575,
+    "images": {
+      "wobble": "plots/8832b8282697.png"
+    },
+    "parallax_mas": 28.21099380579194,
+    "period_days": 297.63980710552124,
+    "period_error_days": 2.6865907,
+    "photocentre_semimajor_mas": 0.21263839497145784
+  },
+  "96428ba5acfc": {
+    "eccentricity": 0.1935465120071296,
+    "images": {
+      "wobble": "plots/96428ba5acfc.png"
+    },
+    "parallax_mas": 30.81629141503522,
+    "period_days": 590.7587868132332,
+    "period_error_days": 1.4491138,
+    "photocentre_semimajor_mas": 1.2780776241636491
+  },
+  "9960a69b754e": {
+    "eccentricity": 0.7368206298458174,
+    "images": {
+      "wobble": "plots/9960a69b754e.png"
+    },
+    "parallax_mas": 40.462806073798426,
+    "period_days": 20.02509152878763,
+    "period_error_days": 0.012965246,
+    "photocentre_semimajor_mas": 0.8354985637403856
+  },
+  "9b792f393eed": {
+    "eccentricity": 0.7260316996036409,
+    "images": {
+      "wobble": "plots/9b792f393eed.png"
+    },
+    "parallax_mas": 1.6598970710388363,
+    "period_days": 4142.853400251992,
+    "period_error_days": 96.40228,
+    "photocentre_semimajor_mas": 26.885075140906128
+  }
+}
