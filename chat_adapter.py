@@ -55,7 +55,18 @@ def main():
         req, timeout=float(os.environ.get("GAIA_MODEL_TIMEOUT", "50"))
     ) as response:
         reply = json.load(response)["choices"][0]["message"]["content"]
-    print(json.dumps(json.loads(reply), allow_nan=False))
+    print(json.dumps(parse(reply), allow_nan=False))
+
+
+def parse(reply):
+    """Accept a bare JSON object, or one wrapped in a code fence or surrounded by prose."""
+    try:
+        return json.loads(reply)
+    except json.JSONDecodeError:
+        start = reply.find("{")
+        if start < 0:
+            raise
+        return json.JSONDecoder().raw_decode(reply[start:])[0]
 
 
 if __name__ == "__main__":

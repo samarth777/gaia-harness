@@ -43,6 +43,30 @@ For the included chat-completions adapter, set `GAIA_MODEL_URL` to the full endp
 
 Actions consume call and compute budgets. A successful request also uses an observation credit. Repeat requests reuse earlier results and still consume calls. Default limits are 12 calls, 18 compute credits, one observation credit, and 60 seconds per model turn. Use `--calls`, `--compute`, `--observations` and `--timeout` to change them. Unavailable or invented citations fail validation. Adapters are trusted executables. For a blinded trial, isolate the model process from the curator files or run it behind an endpoint.
 
+The adapter accepts a reply that is a bare JSON object, one wrapped in a Markdown code block, or one with text around it. It parses the first JSON object in the reply.
+
+### Example: Claude Opus 5.5 through OpenRouter
+
+Put `OPENROUTER_KEY=...` in a local `.env` file. The file is gitignored. Then run:
+
+```sh
+set -a && . ./.env && set +a
+GAIA_MODEL_URL=https://openrouter.ai/api/v1/chat/completions \
+GAIA_MODEL_NAME=anthropic/claude-opus-5.5 \
+GAIA_MODEL_TOKEN="$OPENROUTER_KEY" GAIA_MODEL_TIMEOUT=170 \
+.venv/bin/python episodes.py run --case 81821b28c3a3 --stage both --timeout 180 \
+  --output runs/opus55-gaia4b.json -- .venv/bin/python chat_adapter.py
+```
+
+Results of one run on Gaia-4 b (`81821b28c3a3`), 2026-12-06:
+
+| Stage | Model behaviour | Outcome |
+|---|---|---|
+| initial | Requested all three follow-up kinds (none available yet), then ran `physics`, `inspect_diagnostics` and `fit_astrometry` (P ≈ 579 d, ΔBIC ≈ 1702). It abstained because a luminous binary could not yet be ruled out, and named `radial_velocities` as the next observation. | **invalid**. The decision matched the expected `abstain`, but the citation list included e2, e5 and e7, which were "not available" request results. |
+| followup | Ran `request_observation(radial_velocities)`, `fit_rv`, `compare_orbits` and `fit_joint`. It submitted `planet_or_black_hole`, subtype `planet` (≈10.8 M_Jup, P ≈ 576 d), and discussed the 517-day RV-only period. | **rubric pass** |
+
+**Known issue.** Citing an unavailable observation result fails validation, and a single invalid action ends the episode. The task prompt the model sees does not state this rule. It only says to cite evidence IDs. A capable model can therefore make the correct decision and still score zero. Before using rubric scores as an RL reward, either state the rule in `TASK` or return validation errors to the model as a retry that consumes budget. Otherwise format failures will dominate the reward.
+
 ## Science tools and assumptions
 
 - `inspect_case`, `physics`, and `visuals` expose allowlisted measurements, competing catalog fits, photocentre mass function and available images.

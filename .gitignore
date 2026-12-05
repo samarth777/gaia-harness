@@ -4,3 +4,4 @@ __pycache__/
 runs/
 harbor_build/cache/
 __pycache__/
+.env
