@@ -1,0 +1,25 @@
+{
+ "checks": [
+  {
+   "key": "period_days",
+   "kind": "rel",
+   "value": 479.76668551778874,
+   "tol": 0.05,
+   "weight": 2
+  },
+  {
+   "key": "photocentre_semimajor_mas",
+   "kind": "rel",
+   "value": 0.1809825375991638,
+   "tol": 0.25,
+   "weight": 1.5
+  },
+  {
+   "key": "eccentricity",
+   "kind": "abs",
+   "value": 0.31220935998025257,
+   "tol": 0.2584637999534607,
+   "weight": 1
+  }
+ ]
+}

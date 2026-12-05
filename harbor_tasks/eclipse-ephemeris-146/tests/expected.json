@@ -1,0 +1,43 @@
+{
+ "checks": [
+  {
+   "key": "next_primary_eclipses",
+   "kind": "list_abs",
+   "value": [
+    3182.111037362075,
+    3183.550633856634,
+    3184.9902303511926
+   ],
+   "tol": 0.002,
+   "weight": 1.5
+  },
+  {
+   "key": "secondary_phase",
+   "kind": "abs",
+   "value": 0.5,
+   "tol": 0.002,
+   "weight": 1
+  },
+  {
+   "key": "ecosw_approx",
+   "kind": "abs",
+   "value": 0.0,
+   "tol": 0.003,
+   "weight": 1
+  },
+  {
+   "key": "eccentric",
+   "kind": "bool",
+   "value": false,
+   "tol": 0,
+   "weight": 1
+  },
+  {
+   "key": "primary_duration_hours",
+   "kind": "rel",
+   "value": 6.208021306467482,
+   "tol": 0.01,
+   "weight": 0.5
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/luminous-companion-test-006"
+description = "Is the companion luminous? Photocentre vs spectroscopic orbit"
+keywords = ["astronomy", "gaia", "dr4", "luminous_companion_test"]
+
+[metadata]
+family = "luminous_companion_test"
+difficulty = "hard"
+target_id = "gdr4-0870e6b3bfdd"
+gaia_source_id = "6053544438486009728"
+solution_type = "AstroSpectroSB1"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit"
+label_source = "computed (3-sigma rule on a0/a1)"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

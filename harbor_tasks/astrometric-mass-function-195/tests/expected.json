@@ -1,0 +1,39 @@
+{
+ "checks": [
+  {
+   "key": "a0_au",
+   "kind": "rel",
+   "value": 0.6545834417272957,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "astrometric_mass_function_msun",
+   "kind": "rel",
+   "value": 0.03126564522981965,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "astrometric_mass_function_rel_err",
+   "kind": "rel",
+   "value": 0.48385169019321206,
+   "tol": 0.05,
+   "weight": 1
+  },
+  {
+   "key": "parallax_over_error",
+   "kind": "rel",
+   "value": 20.57140690566028,
+   "tol": 0.01,
+   "weight": 0.5
+  },
+  {
+   "key": "distance_reliable",
+   "kind": "bool",
+   "value": true,
+   "tol": 0,
+   "weight": 1
+  }
+ ]
+}

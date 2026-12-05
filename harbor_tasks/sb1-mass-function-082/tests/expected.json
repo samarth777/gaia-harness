@@ -1,0 +1,32 @@
+{
+ "checks": [
+  {
+   "key": "mass_function_msun",
+   "kind": "rel",
+   "value": 6.186343801148751e-07,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "a1_sini_au",
+   "kind": "rel",
+   "value": 0.0004324999968225202,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "m2_min_msun",
+   "kind": "rel",
+   "value": 0.009401165445642174,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "m2_min_class",
+   "kind": "exact",
+   "value": "planet",
+   "tol": 0,
+   "weight": 1
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "checks": [
+  {
+   "key": "a0_au",
+   "kind": "rel",
+   "value": 0.4763020834573299,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "m2_dark_msun",
+   "kind": "rel",
+   "value": 0.071123539924417,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "m2_dark_mjup",
+   "kind": "rel",
+   "value": 74.50655955033787,
+   "tol": 0.02,
+   "weight": 0.5
+  },
+  {
+   "key": "companion_class",
+   "kind": "exact",
+   "value": "brown_dwarf",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

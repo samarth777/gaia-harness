@@ -1,0 +1,41 @@
+{
+ "solution_type": "SB1",
+ "subtype": "Elliptical",
+ "obj_func_value": 46.231998443603516,
+ "gof": 3.71832537651062,
+ "significance": 43.19235610961914,
+ "efficiency": 0.21418942511081696,
+ "bic": 0.0,
+ "flags": 45035996542140416,
+ "period": 17.784733715962627,
+ "period_error": 0.0020062311086803675,
+ "t_periastron": -7.695228105222046,
+ "t_periastron_error": 3.7297821044921875,
+ "eccentricity": 0.022550968268452105,
+ "eccentricity_error": 0.023950081318616867,
+ "arg_periastron": 318.71805741651565,
+ "arg_periastron_error": 76.11292266845703,
+ "astrometric_jitter": 0.0,
+ "rv_n_obs_primary": 22.0,
+ "rv_n_good_obs_primary": 22.0,
+ "rv_n_obs_secondary": 0.0,
+ "rv_n_good_obs_secondary": 0.0,
+ "center_of_mass_velocity": -13.821152255458111,
+ "center_of_mass_velocity_error": 1.1942652463912964,
+ "semi_amplitude_primary": 79.46717076243098,
+ "semi_amplitude_primary_error": 1.8398433923721313,
+ "largest_gap_in_phase": 0.1941634915314916,
+ "conf_spectro_period": 1.0,
+ "f_statistics": 1.0,
+ "n_sucessive_empty_bins": 6.0,
+ "n_edge_observations": 0.0,
+ "n_significant_periods": [
+  19,
+  0
+ ],
+ "highest_peaks_ratio": [
+  17.01260757446289,
+  null
+ ],
+ "bootstrap_probability": 1.0
+}

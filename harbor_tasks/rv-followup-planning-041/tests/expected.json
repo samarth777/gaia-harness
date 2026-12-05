@@ -1,0 +1,25 @@
+{
+ "checks": [
+  {
+   "key": "m2_dark_msun",
+   "kind": "rel",
+   "value": 0.09322032543173071,
+   "tol": 0.02,
+   "weight": 1
+  },
+  {
+   "key": "k1_predicted_ms",
+   "kind": "rel",
+   "value": 436.0742201664843,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "instrument",
+   "kind": "exact",
+   "value": "CHIRON",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

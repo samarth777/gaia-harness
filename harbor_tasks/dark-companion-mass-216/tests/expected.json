@@ -1,0 +1,32 @@
+{
+ "checks": [
+  {
+   "key": "a0_au",
+   "kind": "rel",
+   "value": 1.2305682290848847,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "m2_dark_msun",
+   "kind": "rel",
+   "value": 0.40631962474152306,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "m2_dark_mjup",
+   "kind": "rel",
+   "value": 425.64638022020347,
+   "tol": 0.02,
+   "weight": 0.5
+  },
+  {
+   "key": "companion_class",
+   "kind": "exact",
+   "value": "star",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

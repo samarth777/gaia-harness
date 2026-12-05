@@ -1,0 +1,39 @@
+{
+ "checks": [
+  {
+   "key": "a0_au",
+   "kind": "rel",
+   "value": 0.07551061967401147,
+   "tol": 0.01,
+   "weight": 0.5
+  },
+  {
+   "key": "a1_au",
+   "kind": "rel",
+   "value": 0.10196942878564334,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "ratio",
+   "kind": "rel",
+   "value": 0.7405221405402528,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "ratio_err",
+   "kind": "rel",
+   "value": 0.04769240526402168,
+   "tol": 0.05,
+   "weight": 1
+  },
+  {
+   "key": "verdict",
+   "kind": "exact",
+   "value": "luminous_companion",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

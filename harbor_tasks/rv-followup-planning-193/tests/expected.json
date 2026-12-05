@@ -1,0 +1,25 @@
+{
+ "checks": [
+  {
+   "key": "m2_dark_msun",
+   "kind": "rel",
+   "value": 0.43730030581089857,
+   "tol": 0.02,
+   "weight": 1
+  },
+  {
+   "key": "k1_predicted_ms",
+   "kind": "rel",
+   "value": 8000.637812960134,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "instrument",
+   "kind": "exact",
+   "value": "LAMOST-MRS",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

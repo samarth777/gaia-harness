@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/dark-companion-mass-196"
+description = "Dark-companion mass from a Gaia astrometric orbit"
+keywords = ["astronomy", "gaia", "dr4", "dark_companion_mass"]
+
+[metadata]
+family = "dark_companion_mass"
+difficulty = "medium"
+target_id = "gdr4-3305f8f22bde"
+gaia_source_id = "5649413579578882816"
+solution_type = "Orbital"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit + NssMasses"
+label_source = "computed (dark-companion assumption)"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

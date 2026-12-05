@@ -1,0 +1,32 @@
+{
+ "checks": [
+  {
+   "key": "mass_function_msun",
+   "kind": "rel",
+   "value": 0.044724527240533996,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "a1_sini_au",
+   "kind": "rel",
+   "value": 0.30122629160517095,
+   "tol": 0.01,
+   "weight": 1
+  },
+  {
+   "key": "m2_min_msun",
+   "kind": "rel",
+   "value": 0.5222856856453858,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "m2_min_class",
+   "kind": "exact",
+   "value": "star",
+   "tol": 0,
+   "weight": 1
+  }
+ ]
+}

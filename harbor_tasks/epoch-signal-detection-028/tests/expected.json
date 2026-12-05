@@ -1,0 +1,18 @@
+{
+ "checks": [
+  {
+   "key": "orbit_detected",
+   "kind": "bool",
+   "value": true,
+   "tol": 0,
+   "weight": 2
+  },
+  {
+   "key": "period_days",
+   "kind": "rel",
+   "value": 208.92934388264192,
+   "tol": 0.05,
+   "weight": 1
+  }
+ ]
+}

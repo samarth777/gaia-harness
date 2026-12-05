@@ -1,0 +1,25 @@
+{
+ "checks": [
+  {
+   "key": "m2_dark_msun",
+   "kind": "rel",
+   "value": 0.11042871081473708,
+   "tol": 0.02,
+   "weight": 1
+  },
+  {
+   "key": "k1_predicted_ms",
+   "kind": "rel",
+   "value": 2526.066840034215,
+   "tol": 0.02,
+   "weight": 1.5
+  },
+  {
+   "key": "instrument",
+   "kind": "exact",
+   "value": "APOGEE",
+   "tol": 0,
+   "weight": 1.5
+  }
+ ]
+}

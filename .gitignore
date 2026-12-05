@@ -2,3 +2,5 @@
 __pycache__/
 .ruff_cache/
 runs/
+harbor_build/cache/
+__pycache__/

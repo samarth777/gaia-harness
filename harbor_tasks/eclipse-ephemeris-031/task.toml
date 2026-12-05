@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/eclipse-ephemeris-031"
+description = "Eclipse ephemeris and e·cos(ω) from eclipse timing"
+keywords = ["astronomy", "gaia", "dr4", "eclipse_ephemeris"]
+
+[metadata]
+family = "eclipse_ephemeris"
+difficulty = "easy"
+target_id = "gdr4-b7b57423483d"
+gaia_source_id = "5731744460511236224"
+solution_type = "EclipsingBinary"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit"
+label_source = "computed from catalogue ephemeris"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

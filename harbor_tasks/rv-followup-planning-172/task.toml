@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/rv-followup-planning-172"
+description = "Planning RV follow-up of a Gaia astrometric orbit"
+keywords = ["astronomy", "gaia", "dr4", "rv_followup_planning"]
+
+[metadata]
+family = "rv_followup_planning"
+difficulty = "medium"
+target_id = "gdr4-a589cd9f0ae7"
+gaia_source_id = "1155829304841365248"
+solution_type = "Orbital"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit + NssMasses"
+label_source = "computed (dark-companion assumption)"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

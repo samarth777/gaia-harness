@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/sb1-mass-function-134"
+description = "Spectroscopic binary mass function and minimum companion mass"
+keywords = ["astronomy", "gaia", "dr4", "sb1_mass_function"]
+
+[metadata]
+family = "sb1_mass_function"
+difficulty = "easy"
+target_id = "gdr4-71f826009b8f"
+gaia_source_id = "311636887058879232"
+solution_type = "SB1"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit + NssMasses"
+label_source = "computed; mass function cross-checked against ESA's published value (<1%)"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

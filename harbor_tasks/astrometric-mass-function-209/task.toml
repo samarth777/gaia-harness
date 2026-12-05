@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/astrometric-mass-function-209"
+description = "Photocentre orbit scale and astrometric mass function"
+keywords = ["astronomy", "gaia", "dr4", "astrometric_mass_function"]
+
+[metadata]
+family = "astrometric_mass_function"
+difficulty = "easy"
+target_id = "gdr4-2c21bd989b93"
+gaia_source_id = "525515709965609600"
+solution_type = "Orbital"
+data_release = "Gaia DR4"
+provenance = "NssTwoBodyOrbit"
+label_source = "computed from catalogue values"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

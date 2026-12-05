@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/epoch-signal-detection-142"
+description = "Detect an orbit in Gaia epoch astrometry"
+keywords = ["astronomy", "gaia", "dr4", "epoch_signal_detection"]
+
+[metadata]
+family = "epoch_signal_detection"
+difficulty = "hard"
+target_id = "gdr4-96284adb51a2"
+gaia_source_id = "15572112601929472"
+solution_type = "none"
+data_release = "Gaia DR4"
+provenance = "EpochAstrometryGoldenSample + NssTwoBodyOrbit"
+label_source = "DR4 pipeline outcome; reference refit agrees"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

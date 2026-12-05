@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "gaia-dr4/epoch-orbit-recovery-188"
+description = "Recover a photocentre orbit from Gaia epoch astrometry"
+keywords = ["astronomy", "gaia", "dr4", "epoch_orbit_recovery"]
+
+[metadata]
+family = "epoch_orbit_recovery"
+difficulty = "hard"
+target_id = "gdr4-b71923003d29"
+gaia_source_id = "5236440693009652864"
+solution_type = "Orbital"
+data_release = "Gaia DR4"
+provenance = "EpochAstrometryGoldenSample + NssTwoBodyOrbit"
+label_source = "published DR4 Orbital solution; reference refit agrees"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048

@@ -1,0 +1,11 @@
+{
+ "checks": [
+  {
+   "key": "orbit_detected",
+   "kind": "bool",
+   "value": false,
+   "tol": 0,
+   "weight": 3
+  }
+ ]
+}
