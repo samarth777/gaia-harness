@@ -1,0 +1,30 @@
+{
+  "model": "thinkingmachines/inkling-2-mini",
+  "results": [
+    {
+      "task": "gaia-4ee98d01c68296",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-047ba7d1e105cf",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-001a8cbc6d6613",
+      "status": "turn_limit",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-00001fe814ebd0",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-419c837f285fc9",
+      "status": "submitted",
+      "reward": 1.0
+    }
+  ]
+}

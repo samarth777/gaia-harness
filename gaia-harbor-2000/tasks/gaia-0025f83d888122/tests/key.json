@@ -1,0 +1,1 @@
+{"values":{"first_visit":1,"second_visit":4,"swing_kms":10.244717831429739},"decision":"resolvable","tools":["inspect_astrometry","predict_visits"]}

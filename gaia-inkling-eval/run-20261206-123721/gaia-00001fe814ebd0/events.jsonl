@@ -1,0 +1,3 @@
+{"tool": "inspect_case", "evidence_id": "fea45de58fb54d8e1633c8ca", "result": {"release": "DR4", "family": "scan-angle", "tools": ["inspect_case", "inspect_scan_harmonic", "inspect_orbital_signal"], "context": "Published K1A0 third-harmonic validation analysis.", "case": "gaia-00001fe814ebd0"}}
+{"tool": "inspect_scan_harmonic", "evidence_id": "8d8cfa3b3a8d41501a562657", "result": {"amplitude_mas": 0.5284029841423035, "standard_error_mas": 0.24878500401973724}}
+{"tool": "inspect_orbital_signal", "evidence_id": "407bac6bc2d146dc0c978171", "result": {"axis_mas": 2.611454963684082, "standard_error_mas": 0.5740839838981628}}

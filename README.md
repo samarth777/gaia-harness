@@ -1,5 +1,7 @@
 # Gaia companion vetting harness
 
+See the [GaiaVetter project notes](GAIA-VETTING-NOTES.md) for the evaluated 2,000-task collection, Podman replay, Inkling transcripts, and benchmark limitations.
+
 Run a model through a retrospective investigation of one orbital signal. It can request evidence, compare independent measurements, fit a shared orbit, abstain, and cite the results behind its decision. The offline reference bundle has ten catalog cases. Three have paired integration episodes and expert-source-backed outcome labels. The reference policies are scripted demonstrations.
 
 ## Run the six reference episodes

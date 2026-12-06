@@ -1,0 +1,15 @@
+schema_version = "1.4"
+[metadata]
+domain = "Gaia DR4 astrometry"
+[agent]
+user = "observer"
+timeout_sec = 600
+[verifier]
+user = "root"
+timeout_sec = 60
+[environment]
+cpus = 1
+memory_mb = 1536
+network_mode = "no-network"
+[environment.healthcheck]
+command = "test -S /run/gaia.sock"

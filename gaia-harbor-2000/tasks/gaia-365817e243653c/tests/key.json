@@ -1,0 +1,1 @@
+{"values":{"best_period_days":130,"delta_bic":33.6208641643652,"holdout_ratio":0.5193006959092705},"decision":"retain_period_candidate","tools":["fit_single_star","scan_periods"]}

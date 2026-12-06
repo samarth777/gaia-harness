@@ -1,0 +1,3 @@
+{"tool": "inspect_case", "evidence_id": "a9205a9f4fd927ea8ebdef9e", "result": {"release": "DR4", "family": "dark-companion", "tools": ["inspect_case", "physics", "stellar_context"], "context": "Published Gaia DR4 catalog fit(s).", "case": "gaia-001a8cbc6d6613"}}
+{"tool": "physics", "evidence_id": "70c681fd00b7f1e538bd9db5", "result": {"photocentre_semimajor_au": 0.008193777120432417, "photocentric_mass_function_msun": 4.0770622591946846e-07, "interpretation": "Point estimate using uncorrected catalog parallax. Flux from a luminous companion can shrink the photocentre orbit. This value alone cannot determine the companion type or validate the fit."}}
+{"tool": "stellar_context", "evidence_id": "a893cbfe8beba9b161873e62", "result": {"host_mass_msun": 0.7089948654174805}}

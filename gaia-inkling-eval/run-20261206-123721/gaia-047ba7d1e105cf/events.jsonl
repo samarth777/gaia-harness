@@ -1,0 +1,3 @@
+{"tool": "inspect_case", "evidence_id": "0e65ea2747693a645de0be41", "result": {"release": "DR4", "family": "double-lined", "tools": ["inspect_case", "inspect_rv", "binary_dynamics"], "context": "Published Gaia DR4 catalog fit(s).", "case": "gaia-047ba7d1e105cf"}}
+{"tool": "inspect_rv", "evidence_id": "b9226659daeb10d8d3fe247a", "result": {"k1_kms": 88.57798442172195, "k2_kms": 134.71575882899128, "period_days": 0.2771071650674908, "eccentricity": 0.03695755792512848}}
+{"tool": "binary_dynamics", "evidence_id": "125a88863f015344305b8f95", "result": {"a1_sini_au": 0.0022546815730288537, "a2_sini_au": 0.003429081628028549}}

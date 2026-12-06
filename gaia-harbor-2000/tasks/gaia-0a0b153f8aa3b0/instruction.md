@@ -1,0 +1,7 @@
+# Gaia observing case gaia-0a0b153f8aa3b0
+
+Test a circular astrometric orbit on real transit-binned measurements. The harness fits position, proper motion and parallax using the first 75% of chronological transits (rounded down), then searches a fixed grid by adding four projected sinusoidal terms. Choose best_period_days by minimum training chi-square, breaking ties with the shorter period. Report delta_bic = null training chi-square minus selected training chi-square minus 4 ln(number of training transits), and holdout_ratio = selected holdout chi-square divided by null holdout chi-square. Choose retain_period_candidate only when delta_bic >=10 and holdout_ratio <1, otherwise insufficient_support. The fixed-grid score is a screening diagnostic.
+
+Use the local Gaia harness. Start with `gaia inspect_case` to see the available actions, then run `gaia OPERATION` for the evidence you need. Each reply contains a result and an episode-specific evidence_id. Write /work/answer.json as an object with results (the requested named numeric fields), decision (one of the choices above), and evidence (a list of IDs from the operations supplying the measurements). Report at least five significant figures. Use integer indices where requested.
+
+Partial credit is awarded for correct quantities supported by cited operations. Full credit requires the correct decision, numerical results and both diagnostic operations. The thresholds in this task define the exercise's screening decision.

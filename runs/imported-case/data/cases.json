@@ -1,0 +1,9 @@
+{
+  "case-1": {
+    "period_days": 581.3163614846218,
+    "period_error_days": 3.444121837615967,
+    "eccentricity": 0.45236261569343506,
+    "parallax_mas": 13.62243134887546,
+    "photocentre_semimajor_mas": 0.2639061478998981
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "task": "gaia-03a9f5287be987",
+    "source_id": "4310774532325866240",
+    "split": "holdout",
+    "family": "dark-companion",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=713221/sector_001/NssTwoBodyOrbit_713221_001_001.parquet",
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/NssOrbitalAlternativeValidationCriteriaK1A0/data/NssOrbitalAlternativeValidationCriteriaK1A0.parquet"
+    ],
+    "difficulty": 0.12600308328094767
+  },
+  {
+    "task": "gaia-00356dfe83edca",
+    "source_id": "6047943427483910784",
+    "split": "holdout",
+    "family": "dark-companion",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=A1331/sector_001/NssTwoBodyOrbit_A1331_001_001.parquet",
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/NssOrbitalAlternativeValidationCriteriaK1A0/data/NssOrbitalAlternativeValidationCriteriaK1A0.parquet"
+    ],
+    "difficulty": 0.06840097501807811
+  },
+  {
+    "task": "gaia-04ec2db5763d61",
+    "source_id": "2838481763520137600",
+    "split": "holdout",
+    "family": "dark-companion",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=432/sector_001/NssTwoBodyOrbit_432_001_001.parquet",
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/NssOrbitalAlternativeValidationCriteriaK1A0/data/NssOrbitalAlternativeValidationCriteriaK1A0.parquet"
+    ],
+    "difficulty": 0.052249815564267416
+  },
+  {
+    "task": "gaia-056767dd811460",
+    "source_id": "2040538794835430912",
+    "split": "holdout",
+    "family": "dark-companion",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=32022/sector_001/NssTwoBodyOrbit_32022_001_001.parquet",
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Performance_verification/NssOrbitalAlternativeValidationCriteriaK1A0/data/NssOrbitalAlternativeValidationCriteriaK1A0.parquet"
+    ],
+    "difficulty": 0.04606271340388333
+  },
+  {
+    "task": "gaia-25650ff1bd0bc7",
+    "source_id": "514103397749456384",
+    "split": "holdout",
+    "family": "transit-influence",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=03210/sector_001/EpochAstrometryGoldenSample_03210_001_003.parquet"
+    ],
+    "difficulty": 195
+  },
+  {
+    "task": "gaia-85e4a68be4e2c3",
+    "source_id": "514105047016818560",
+    "split": "holdout",
+    "family": "transit-influence",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=03210/sector_001/EpochAstrometryGoldenSample_03210_001_003.parquet"
+    ],
+    "difficulty": 188
+  },
+  {
+    "task": "gaia-1535e45aa7caa5",
+    "source_id": "514099991831956096",
+    "split": "holdout",
+    "family": "transit-influence",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=03210/sector_001/EpochAstrometryGoldenSample_03210_001_003.parquet"
+    ],
+    "difficulty": 186
+  },
+  {
+    "task": "gaia-16650c00d2fd3a",
+    "source_id": "514106009089485824",
+    "split": "holdout",
+    "family": "transit-influence",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=03210/sector_001/EpochAstrometryGoldenSample_03210_001_003.parquet"
+    ],
+    "difficulty": 186
+  },
+  {
+    "task": "gaia-36044f20724fd0",
+    "source_id": "4093583735562706944",
+    "split": "holdout",
+    "family": "period-search",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=7012132/sector_001/EpochAstrometryGoldenSample_7012132_001_001.parquet"
+    ],
+    "difficulty": 10.87078147937098
+  },
+  {
+    "task": "gaia-2b7f6c2c64ea20",
+    "source_id": "6186672344304619008",
+    "split": "holdout",
+    "family": "period-search",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=A232/sector_001/EpochAstrometryGoldenSample_A232_001_005.parquet"
+    ],
+    "difficulty": 7.929626046178866
+  },
+  {
+    "task": "gaia-1db88bc8fa46b8",
+    "source_id": "5872765833363416576",
+    "split": "holdout",
+    "family": "period-search",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=A03000/sector_001/EpochAstrometryGoldenSample_A03000_001_001.parquet"
+    ],
+    "difficulty": 5.282164090051508
+  },
+  {
+    "task": "gaia-05050d088e9992",
+    "source_id": "4093578792175864064",
+    "split": "holdout",
+    "family": "period-search",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=7012132/sector_001/EpochAstrometryGoldenSample_7012132_001_001.parquet"
+    ],
+    "difficulty": 4.51353284217777
+  },
+  {
+    "task": "gaia-9a7defd25a974e",
+    "source_id": "2833639312448202880",
+    "split": "holdout",
+    "family": "rv-scheduling",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=432/sector_001/NssTwoBodyOrbit_432_001_001.parquet"
+    ],
+    "difficulty": 0.6904254267809515
+  },
+  {
+    "task": "gaia-ead2d5f0bfbb88",
+    "source_id": "2845792626787691008",
+    "split": "holdout",
+    "family": "rv-scheduling",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=432/sector_001/NssTwoBodyOrbit_432_001_001.parquet"
+    ],
+    "difficulty": 0.6499575642369768
+  },
+  {
+    "task": "gaia-637238b29890a8",
+    "source_id": "1391630499814956160",
+    "split": "holdout",
+    "family": "rv-scheduling",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=2122/sector_001/NssTwoBodyOrbit_2122_001_001.parquet"
+    ],
+    "difficulty": 0.6202409775288124
+  },
+  {
+    "task": "gaia-863dab9da7aee1",
+    "source_id": "3133069314044088704",
+    "split": "holdout",
+    "family": "rv-scheduling",
+    "release": "DR4",
+    "urls": [
+      "https://cdn.gea.esac.esa.int/Gaia/gdr4/Non-single_stars/NssTwoBodyOrbit/data/region=51233/sector_001/NssTwoBodyOrbit_51233_001_001.parquet"
+    ],
+    "difficulty": 0.5306815758376682
+  }
+]

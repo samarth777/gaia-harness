@@ -1,0 +1,11 @@
+{
+  "request": {
+    "adql": "SELECT source_id,period,period_error,parallax,eccentricity,solution_type,semi_major_axis,semi_major_axis_error,inclination,arg_periastron,pos_ascending_node FROM gaiadr4.nss_two_body_orbit WHERE source_id=1457486023639239296"
+  },
+  "release": "4",
+  "source_id": "1457486023639239296",
+  "utc": "2026-12-05T16:52:22.282977+00:00",
+  "files": {
+    "fits.vot": "0da16bbe049a9729775e707dccb71e18cd0e5247aa90946611bac35d3cf5e8d3"
+  }
+}

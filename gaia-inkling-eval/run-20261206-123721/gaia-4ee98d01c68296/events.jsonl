@@ -1,0 +1,3 @@
+{"tool": "inspect_case", "evidence_id": "70be04ef5af30ba48858577c", "result": {"release": "DR4", "family": "orbit-agreement", "tools": ["inspect_case", "inspect_astrometry", "inspect_rv"], "context": "Published Gaia DR4 catalog fit(s).", "case": "gaia-4ee98d01c68296"}}
+{"tool": "inspect_astrometry", "evidence_id": "c299a443378fc6df7fc05262", "result": {"period_days": 1801.4836980025289, "period_error_days": 333.4526062011719}}
+{"tool": "inspect_rv", "evidence_id": "b0cc9e046845486930229867", "result": {"period_days": 5.201067061648689, "period_error_days": 0.0002046470035566017}}

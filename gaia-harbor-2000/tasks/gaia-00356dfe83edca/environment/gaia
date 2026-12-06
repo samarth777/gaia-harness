@@ -1,0 +1,15 @@
+#!/usr/local/bin/python
+import json
+import os
+import socket
+import sys
+
+if len(sys.argv)!=2:
+    raise SystemExit("Usage: gaia list | gaia OPERATION")
+with socket.socket(socket.AF_UNIX) as sock:
+    sock.connect(os.environ.get("GAIA_SOCKET","/run/gaia.sock"))
+    sock.sendall((sys.argv[1]+"\n").encode())
+    reply=json.load(sock.makefile("r"))
+print(json.dumps(reply,allow_nan=False))
+if "error" in reply:
+    raise SystemExit(1)

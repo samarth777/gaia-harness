@@ -1,0 +1,85 @@
+{
+  "model": "thinkingmachines/inkling-2-mini",
+  "results": [
+    {
+      "task": "gaia-03a9f5287be987",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-00356dfe83edca",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-04ec2db5763d61",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-056767dd811460",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-25650ff1bd0bc7",
+      "status": "length",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-85e4a68be4e2c3",
+      "status": "submitted",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-1535e45aa7caa5",
+      "status": "turn_limit",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-16650c00d2fd3a",
+      "status": "submitted",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-36044f20724fd0",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-2b7f6c2c64ea20",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-1db88bc8fa46b8",
+      "status": "submitted",
+      "reward": 0.0
+    },
+    {
+      "task": "gaia-05050d088e9992",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-9a7defd25a974e",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-ead2d5f0bfbb88",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-637238b29890a8",
+      "status": "submitted",
+      "reward": 1.0
+    },
+    {
+      "task": "gaia-863dab9da7aee1",
+      "status": "submitted",
+      "reward": 1.0
+    }
+  ]
+}

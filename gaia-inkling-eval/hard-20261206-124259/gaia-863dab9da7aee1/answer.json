@@ -1,0 +1,12 @@
+{
+  "results": {
+    "first_visit": 2,
+    "second_visit": 8,
+    "swing_kms": 1.0083507988199927
+  },
+  "decision": "resolvable",
+  "evidence": [
+    "cb7db6b7e69e6f002e26dc00",
+    "e3105ed1b3585469842b521c"
+  ]
+}

@@ -1,0 +1,2084 @@
+[
+  {
+    "turn": 1,
+    "generation": "gen-1796541204-buUp7F3MbmFTvhVOnbep",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 42,
+      "total_tokens": 620,
+      "cost": 4.476e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.476e-05,
+        "upstream_inference_prompt_cost": 3.468e-05,
+        "upstream_inference_completions_cost": 1.008e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_dad4e54edec58195201f67e7e7cc6902",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"inspect_case\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_dad4e54edec58195201f67e7e7cc6902",
+    "result": {
+      "tool": "inspect_case",
+      "evidence_id": "bdcb85b164e1f262ba4b3410",
+      "result": {
+        "release": "DR4",
+        "family": "transit-influence",
+        "tools": [
+          "inspect_case",
+          "fit_single_star",
+          "inspect_influence"
+        ],
+        "context": "AGIS-accepted, inverse-variance transit means; MJD TCB and mas.",
+        "case": "gaia-1535e45aa7caa5"
+      }
+    }
+  },
+  {
+    "turn": 2,
+    "generation": "gen-1796541205-i7Jx5tRkyFOYMtNqASAS",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 751,
+      "completion_tokens": 68,
+      "total_tokens": 819,
+      "cost": 3.6804e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.6804e-05,
+        "upstream_inference_prompt_cost": 2.0484e-05,
+        "upstream_inference_completions_cost": 1.632e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 31,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_85764d9cfd42832569ca07a14d3b4592",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"fit_single_star\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_85764d9cfd42832569ca07a14d3b4592",
+    "result": {
+      "tool": "fit_single_star",
+      "evidence_id": "efe68d80d20dbecea1cac98f",
+      "result": {
+        "fit_count": 186,
+        "chi2": 461.76248644651247,
+        "parallax_mas": 0.8934247088778154,
+        "full_count": 186,
+        "time_span_days": 1868.808148279495,
+        "holdout_chi2": null
+      }
+    }
+  },
+  {
+    "turn": 3,
+    "generation": "gen-1796541207-5r5Pc0mFSgGdcKTVt4yf",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 939,
+      "completion_tokens": 71,
+      "total_tokens": 1010,
+      "cost": 4.8804e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.8804e-05,
+        "upstream_inference_prompt_cost": 3.1764e-05,
+        "upstream_inference_completions_cost": 1.704e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 38,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_58436d9377be6d0d7ab5f2018fa50fb8",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"inspect_influence\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_58436d9377be6d0d7ab5f2018fa50fb8",
+    "result": {
+      "tool": "inspect_influence",
+      "evidence_id": "eab8cb1dfcd6dd28c41a6877",
+      "result": {
+        "deletions": [
+          {
+            "transit": 1,
+            "mjd_tcb": 56980.8901789606,
+            "residual_sigma": 0.3345041583279557,
+            "deleted_parallax_mas": 0.8933657526003375
+          },
+          {
+            "transit": 2,
+            "mjd_tcb": 56980.9641508309,
+            "residual_sigma": -2.697327363501991,
+            "deleted_parallax_mas": 0.8938214733387372
+          },
+          {
+            "transit": 3,
+            "mjd_tcb": 56981.1403460241,
+            "residual_sigma": -0.7674722629056582,
+            "deleted_parallax_mas": 0.8935405052225901
+          },
+          {
+            "transit": 4,
+            "mjd_tcb": 56981.2143048617,
+            "residual_sigma": -0.01702517187574719,
+            "deleted_parallax_mas": 0.8934269038792597
+          },
+          {
+            "transit": 5,
+            "mjd_tcb": 56981.3904865825,
+            "residual_sigma": 1.455682595630846,
+            "deleted_parallax_mas": 0.8932213993347157
+          },
+          {
+            "transit": 6,
+            "mjd_tcb": 56981.4644798756,
+            "residual_sigma": 1.7747467837587352,
+            "deleted_parallax_mas": 0.8932126618690257
+          },
+          {
+            "transit": 7,
+            "mjd_tcb": 56981.6406524188,
+            "residual_sigma": -3.006664145215275,
+            "deleted_parallax_mas": 0.8938306723930978
+          },
+          {
+            "transit": 8,
+            "mjd_tcb": 56981.7146289703,
+            "residual_sigma": 2.840331115748947,
+            "deleted_parallax_mas": 0.8931622776654762
+          },
+          {
+            "transit": 9,
+            "mjd_tcb": 56981.8908097162,
+            "residual_sigma": 3.3248588226837814,
+            "deleted_parallax_mas": 0.8930592128188842
+          },
+          {
+            "transit": 10,
+            "mjd_tcb": 56981.9648437112,
+            "residual_sigma": -1.4926497180144291,
+            "deleted_parallax_mas": 0.8935240759392564
+          },
+          {
+            "transit": 11,
+            "mjd_tcb": 56982.1409732112,
+            "residual_sigma": -1.4248086966484501,
+            "deleted_parallax_mas": 0.8935457053981798
+          },
+          {
+            "transit": 12,
+            "mjd_tcb": 56982.2150090718,
+            "residual_sigma": 0.7442260264817615,
+            "deleted_parallax_mas": 0.8933907795543627
+          },
+          {
+            "transit": 13,
+            "mjd_tcb": 56982.3911304451,
+            "residual_sigma": 1.3344887374579482,
+            "deleted_parallax_mas": 0.8933380875363826
+          },
+          {
+            "transit": 14,
+            "mjd_tcb": 56982.4651206728,
+            "residual_sigma": -1.3198006934728999,
+            "deleted_parallax_mas": 0.893474237954294
+          },
+          {
+            "transit": 15,
+            "mjd_tcb": 56982.6412999011,
+            "residual_sigma": 2.762939739739544,
+            "deleted_parallax_mas": 0.8933244541282319
+          },
+          {
+            "transit": 16,
+            "mjd_tcb": 56982.6412999411,
+            "residual_sigma": 2.806017467738243,
+            "deleted_parallax_mas": 0.8933229173327052
+          },
+          {
+            "transit": 17,
+            "mjd_tcb": 56982.715286211,
+            "residual_sigma": 0.19511940646640646,
+            "deleted_parallax_mas": 0.8934210733128286
+          },
+          {
+            "transit": 18,
+            "mjd_tcb": 56982.7152862464,
+            "residual_sigma": 0.2302626766938765,
+            "deleted_parallax_mas": 0.8934204189435692
+          },
+          {
+            "transit": 19,
+            "mjd_tcb": 56982.8914702946,
+            "residual_sigma": -3.005549720071241,
+            "deleted_parallax_mas": 0.8934468328314835
+          },
+          {
+            "transit": 20,
+            "mjd_tcb": 56982.9654585091,
+            "residual_sigma": 0.6784680958949998,
+            "deleted_parallax_mas": 0.8934248732811306
+          },
+          {
+            "transit": 21,
+            "mjd_tcb": 56983.1416605295,
+            "residual_sigma": -0.42186721858799137,
+            "deleted_parallax_mas": 0.893418715271901
+          },
+          {
+            "transit": 22,
+            "mjd_tcb": 56983.2156195446,
+            "residual_sigma": -1.7009935565465255,
+            "deleted_parallax_mas": 0.8933924975507817
+          },
+          {
+            "transit": 23,
+            "mjd_tcb": 56983.3918331424,
+            "residual_sigma": -1.52542873229165,
+            "deleted_parallax_mas": 0.893373156703538
+          },
+          {
+            "transit": 24,
+            "mjd_tcb": 57029.0772820489,
+            "residual_sigma": -0.9599044959860501,
+            "deleted_parallax_mas": 0.8942717951190922
+          },
+          {
+            "transit": 25,
+            "mjd_tcb": 57029.1513085404,
+            "residual_sigma": -1.0579968082304998,
+            "deleted_parallax_mas": 0.8941392006631854
+          },
+          {
+            "transit": 26,
+            "mjd_tcb": 57047.3265218819,
+            "residual_sigma": 1.6106284983342722,
+            "deleted_parallax_mas": 0.8945164305793076
+          },
+          {
+            "transit": 27,
+            "mjd_tcb": 57047.4005074123,
+            "residual_sigma": 0.0004191737982370189,
+            "deleted_parallax_mas": 0.8934249324027757
+          },
+          {
+            "transit": 28,
+            "mjd_tcb": 57081.2971793048,
+            "residual_sigma": 0.6086661388501172,
+            "deleted_parallax_mas": 0.8929762747440002
+          },
+          {
+            "transit": 29,
+            "mjd_tcb": 57081.371152813,
+            "residual_sigma": 0.16181493024186347,
+            "deleted_parallax_mas": 0.8933030962786143
+          },
+          {
+            "transit": 30,
+            "mjd_tcb": 57119.350901765,
+            "residual_sigma": -0.35855265225815286,
+            "deleted_parallax_mas": 0.8932819862633834
+          },
+          {
+            "transit": 31,
+            "mjd_tcb": 57119.527047536,
+            "residual_sigma": 1.8317474248335721,
+            "deleted_parallax_mas": 0.8942428471329249
+          },
+          {
+            "transit": 32,
+            "mjd_tcb": 57119.6010661993,
+            "residual_sigma": -0.06121234794904056,
+            "deleted_parallax_mas": 0.893403151529978
+          },
+          {
+            "transit": 33,
+            "mjd_tcb": 57138.2834527556,
+            "residual_sigma": 0.28307622111978287,
+            "deleted_parallax_mas": 0.8933497014858545
+          },
+          {
+            "transit": 34,
+            "mjd_tcb": 57138.3574482241,
+            "residual_sigma": 0.9431675560691009,
+            "deleted_parallax_mas": 0.893182821004375
+          },
+          {
+            "transit": 35,
+            "mjd_tcb": 57138.5335948985,
+            "residual_sigma": 1.0644954368046222,
+            "deleted_parallax_mas": 0.8930723248127111
+          },
+          {
+            "transit": 36,
+            "mjd_tcb": 57138.6075611504,
+            "residual_sigma": -0.272951563006933,
+            "deleted_parallax_mas": 0.8934894236913086
+          },
+          {
+            "transit": 37,
+            "mjd_tcb": 57197.7773026854,
+            "residual_sigma": -0.5997388858144443,
+            "deleted_parallax_mas": 0.8930576407828456
+          },
+          {
+            "transit": 38,
+            "mjd_tcb": 57221.2831172653,
+            "residual_sigma": 0.11809372643606122,
+            "deleted_parallax_mas": 0.8933560152239888
+          },
+          {
+            "transit": 39,
+            "mjd_tcb": 57221.3571101234,
+            "residual_sigma": -0.4517970190712043,
+            "deleted_parallax_mas": 0.8936439346794147
+          },
+          {
+            "transit": 40,
+            "mjd_tcb": 57256.5200831413,
+            "residual_sigma": 2.741747471603448,
+            "deleted_parallax_mas": 0.8966025534730019
+          },
+          {
+            "transit": 41,
+            "mjd_tcb": 57293.9893184678,
+            "residual_sigma": -0.46347509088727307,
+            "deleted_parallax_mas": 0.8938343019720033
+          },
+          {
+            "transit": 42,
+            "mjd_tcb": 57294.0633597892,
+            "residual_sigma": -0.22897159372186818,
+            "deleted_parallax_mas": 0.8935701721830056
+          },
+          {
+            "transit": 43,
+            "mjd_tcb": 57309.8171162855,
+            "residual_sigma": -0.10144998154713131,
+            "deleted_parallax_mas": 0.893354377948172
+          },
+          {
+            "transit": 44,
+            "mjd_tcb": 57309.9932903013,
+            "residual_sigma": -0.6053946042463438,
+            "deleted_parallax_mas": 0.8929924600409186
+          },
+          {
+            "transit": 45,
+            "mjd_tcb": 57360.1788859339,
+            "residual_sigma": 0.3234379820787447,
+            "deleted_parallax_mas": 0.8934581324171784
+          },
+          {
+            "transit": 46,
+            "mjd_tcb": 57360.2529253991,
+            "residual_sigma": 0.733855502609625,
+            "deleted_parallax_mas": 0.8934934412222334
+          },
+          {
+            "transit": 47,
+            "mjd_tcb": 57360.4290720305,
+            "residual_sigma": -0.011293381838449999,
+            "deleted_parallax_mas": 0.8934229228575393
+          },
+          {
+            "transit": 48,
+            "mjd_tcb": 57360.5030722796,
+            "residual_sigma": -2.1082103908066183,
+            "deleted_parallax_mas": 0.8931613798395069
+          },
+          {
+            "transit": 49,
+            "mjd_tcb": 57360.6791686833,
+            "residual_sigma": 2.0830786586282444,
+            "deleted_parallax_mas": 0.8937479412510759
+          },
+          {
+            "transit": 50,
+            "mjd_tcb": 57425.9390042336,
+            "residual_sigma": -0.051064898501501525,
+            "deleted_parallax_mas": 0.8933918229707173
+          },
+          {
+            "transit": 51,
+            "mjd_tcb": 57426.1151696257,
+            "residual_sigma": -0.42635615963787643,
+            "deleted_parallax_mas": 0.8930884919252573
+          },
+          {
+            "transit": 52,
+            "mjd_tcb": 57457.6683473704,
+            "residual_sigma": -0.3557796779374672,
+            "deleted_parallax_mas": 0.8936916512625857
+          },
+          {
+            "transit": 53,
+            "mjd_tcb": 57502.8998064379,
+            "residual_sigma": -1.880991426632727,
+            "deleted_parallax_mas": 0.8928607033263898
+          },
+          {
+            "transit": 54,
+            "mjd_tcb": 57503.0759871069,
+            "residual_sigma": -0.4507198204607388,
+            "deleted_parallax_mas": 0.8932433339228838
+          },
+          {
+            "transit": 55,
+            "mjd_tcb": 57503.149961854,
+            "residual_sigma": 1.9589323563102101,
+            "deleted_parallax_mas": 0.8939184446648796
+          },
+          {
+            "transit": 56,
+            "mjd_tcb": 57503.3261211022,
+            "residual_sigma": 2.261168888987551,
+            "deleted_parallax_mas": 0.8941313106320612
+          },
+          {
+            "transit": 57,
+            "mjd_tcb": 57503.4001337869,
+            "residual_sigma": -0.6957753423573589,
+            "deleted_parallax_mas": 0.8932629801733403
+          },
+          {
+            "transit": 58,
+            "mjd_tcb": 57503.5763102825,
+            "residual_sigma": 0.3369482049443095,
+            "deleted_parallax_mas": 0.8935148548446081
+          },
+          {
+            "transit": 59,
+            "mjd_tcb": 57515.0825330407,
+            "residual_sigma": 0.7451873760685909,
+            "deleted_parallax_mas": 0.8933278906897119
+          },
+          {
+            "transit": 60,
+            "mjd_tcb": 57515.3326770539,
+            "residual_sigma": 1.6963636423903987,
+            "deleted_parallax_mas": 0.8931780730882558
+          },
+          {
+            "transit": 61,
+            "mjd_tcb": 57515.4066669387,
+            "residual_sigma": -1.1130232183243365,
+            "deleted_parallax_mas": 0.8935548556597653
+          },
+          {
+            "transit": 62,
+            "mjd_tcb": 57515.5828356341,
+            "residual_sigma": -0.33541913945454305,
+            "deleted_parallax_mas": 0.8934867596967639
+          },
+          {
+            "transit": 63,
+            "mjd_tcb": 57515.6568043649,
+            "residual_sigma": -2.2293203009660925,
+            "deleted_parallax_mas": 0.8937411569206943
+          },
+          {
+            "transit": 64,
+            "mjd_tcb": 57515.8330071502,
+            "residual_sigma": 0.07263758296122755,
+            "deleted_parallax_mas": 0.8934103715634616
+          },
+          {
+            "transit": 65,
+            "mjd_tcb": 57515.9069921302,
+            "residual_sigma": 0.2976437876130763,
+            "deleted_parallax_mas": 0.8933792922265137
+          },
+          {
+            "transit": 66,
+            "mjd_tcb": 57574.9011075811,
+            "residual_sigma": 0.3939748245196468,
+            "deleted_parallax_mas": 0.8936479776240017
+          },
+          {
+            "transit": 67,
+            "mjd_tcb": 57575.0772795433,
+            "residual_sigma": -0.12591307342924496,
+            "deleted_parallax_mas": 0.8933284122613995
+          },
+          {
+            "transit": 68,
+            "mjd_tcb": 57602.3279095676,
+            "residual_sigma": 2.6074565281654887,
+            "deleted_parallax_mas": 0.8911159150152922
+          },
+          {
+            "transit": 69,
+            "mjd_tcb": 57672.778945206,
+            "residual_sigma": -0.6528065587929286,
+            "deleted_parallax_mas": 0.8938854006409568
+          },
+          {
+            "transit": 70,
+            "mjd_tcb": 57672.8529803893,
+            "residual_sigma": -1.1424452379129353,
+            "deleted_parallax_mas": 0.89407691318526
+          },
+          {
+            "transit": 71,
+            "mjd_tcb": 57685.0339449481,
+            "residual_sigma": 1.6181270442384244,
+            "deleted_parallax_mas": 0.8942188136070741
+          },
+          {
+            "transit": 72,
+            "mjd_tcb": 57738.540894692,
+            "residual_sigma": 0.5670832460055223,
+            "deleted_parallax_mas": 0.8935785141208891
+          },
+          {
+            "transit": 73,
+            "mjd_tcb": 57738.7170185735,
+            "residual_sigma": -0.5177296814138982,
+            "deleted_parallax_mas": 0.8932379683810123
+          },
+          {
+            "transit": 74,
+            "mjd_tcb": 57804.9616426307,
+            "residual_sigma": 0.33952940981952984,
+            "deleted_parallax_mas": 0.8937846597164356
+          },
+          {
+            "transit": 75,
+            "mjd_tcb": 57834.1994124721,
+            "residual_sigma": 0.7514232528507659,
+            "deleted_parallax_mas": 0.8927714060032103
+          },
+          {
+            "transit": 76,
+            "mjd_tcb": 57834.2733912205,
+            "residual_sigma": -1.0200289819572743,
+            "deleted_parallax_mas": 0.8941241398561592
+          },
+          {
+            "transit": 77,
+            "mjd_tcb": 57889.0111154063,
+            "residual_sigma": 1.4002627899890092,
+            "deleted_parallax_mas": 0.8935686039633389
+          },
+          {
+            "transit": 78,
+            "mjd_tcb": 57889.2613327222,
+            "residual_sigma": -3.0909414738910574,
+            "deleted_parallax_mas": 0.893130502258547
+          },
+          {
+            "transit": 79,
+            "mjd_tcb": 57889.4375078822,
+            "residual_sigma": 0.48249396492867846,
+            "deleted_parallax_mas": 0.8934791024506091
+          },
+          {
+            "transit": 80,
+            "mjd_tcb": 57889.511502469,
+            "residual_sigma": 0.6120317322864121,
+            "deleted_parallax_mas": 0.8934813449136843
+          },
+          {
+            "transit": 81,
+            "mjd_tcb": 57889.6876569848,
+            "residual_sigma": 4.405857879483957,
+            "deleted_parallax_mas": 0.8939743533926977
+          },
+          {
+            "transit": 82,
+            "mjd_tcb": 57889.761653544,
+            "residual_sigma": 0.3195502076387498,
+            "deleted_parallax_mas": 0.8934536403255364
+          },
+          {
+            "transit": 83,
+            "mjd_tcb": 57889.937805301,
+            "residual_sigma": 0.3821000308020699,
+            "deleted_parallax_mas": 0.8934634586945537
+          },
+          {
+            "transit": 84,
+            "mjd_tcb": 57890.0118074657,
+            "residual_sigma": -0.0939029366131138,
+            "deleted_parallax_mas": 0.893417864063295
+          },
+          {
+            "transit": 85,
+            "mjd_tcb": 57890.1879807295,
+            "residual_sigma": 3.3134561614356355,
+            "deleted_parallax_mas": 0.893654901850374
+          },
+          {
+            "transit": 86,
+            "mjd_tcb": 57890.2619684422,
+            "residual_sigma": 2.332213653352041,
+            "deleted_parallax_mas": 0.8935827544206708
+          },
+          {
+            "transit": 87,
+            "mjd_tcb": 57890.4381592562,
+            "residual_sigma": 1.6001595254569436,
+            "deleted_parallax_mas": 0.8935534442557603
+          },
+          {
+            "transit": 88,
+            "mjd_tcb": 57890.5121316827,
+            "residual_sigma": -1.506821615125822,
+            "deleted_parallax_mas": 0.8933238086054796
+          },
+          {
+            "transit": 89,
+            "mjd_tcb": 57890.6882990752,
+            "residual_sigma": 1.8658691217130934,
+            "deleted_parallax_mas": 0.8935564130669962
+          },
+          {
+            "transit": 90,
+            "mjd_tcb": 57890.7623190678,
+            "residual_sigma": 0.769034122726792,
+            "deleted_parallax_mas": 0.8934665855192018
+          },
+          {
+            "transit": 91,
+            "mjd_tcb": 57890.9384612961,
+            "residual_sigma": 1.1375272352226256,
+            "deleted_parallax_mas": 0.8934904018594608
+          },
+          {
+            "transit": 92,
+            "mjd_tcb": 57891.0124617587,
+            "residual_sigma": -0.9792102215966217,
+            "deleted_parallax_mas": 0.8933761729294493
+          },
+          {
+            "transit": 93,
+            "mjd_tcb": 57891.1886273783,
+            "residual_sigma": -0.22945601218983425,
+            "deleted_parallax_mas": 0.8934131156578311
+          },
+          {
+            "transit": 94,
+            "mjd_tcb": 57891.2626371594,
+            "residual_sigma": -0.9378199925483843,
+            "deleted_parallax_mas": 0.893395808939211
+          },
+          {
+            "transit": 95,
+            "mjd_tcb": 57891.5127860952,
+            "residual_sigma": -2.08088552752243,
+            "deleted_parallax_mas": 0.8933646187422499
+          },
+          {
+            "transit": 96,
+            "mjd_tcb": 57891.6889665903,
+            "residual_sigma": 1.428855644715961,
+            "deleted_parallax_mas": 0.8934676650614044
+          },
+          {
+            "transit": 97,
+            "mjd_tcb": 57891.7629469,
+            "residual_sigma": -1.7102201687430503,
+            "deleted_parallax_mas": 0.8933882547253876
+          },
+          {
+            "transit": 98,
+            "mjd_tcb": 57891.9391181885,
+            "residual_sigma": 1.6458129015652518,
+            "deleted_parallax_mas": 0.8934560642088424
+          },
+          {
+            "transit": 99,
+            "mjd_tcb": 57892.0131116875,
+            "residual_sigma": -0.3491050446664208,
+            "deleted_parallax_mas": 0.8934199899297877
+          },
+          {
+            "transit": 100,
+            "mjd_tcb": 57892.1892856291,
+            "residual_sigma": -0.005337239960542812,
+            "deleted_parallax_mas": 0.8934246596084607
+          },
+          {
+            "transit": 101,
+            "mjd_tcb": 57892.2632782366,
+            "residual_sigma": -2.0470096131485733,
+            "deleted_parallax_mas": 0.8934132221501258
+          },
+          {
+            "transit": 102,
+            "mjd_tcb": 57892.4394309991,
+            "residual_sigma": 0.014191758017878838,
+            "deleted_parallax_mas": 0.8934247169777824
+          },
+          {
+            "transit": 103,
+            "mjd_tcb": 57892.5134363896,
+            "residual_sigma": -2.968751122977099,
+            "deleted_parallax_mas": 0.8934300906090115
+          },
+          {
+            "transit": 104,
+            "mjd_tcb": 57892.6896169519,
+            "residual_sigma": -0.3329023972489717,
+            "deleted_parallax_mas": 0.8934269077001852
+          },
+          {
+            "transit": 105,
+            "mjd_tcb": 57892.7635970339,
+            "residual_sigma": -2.288899776011203,
+            "deleted_parallax_mas": 0.8934465268002971
+          },
+          {
+            "transit": 106,
+            "mjd_tcb": 57892.9397630849,
+            "residual_sigma": 0.6578003316590574,
+            "deleted_parallax_mas": 0.8934119296592925
+          },
+          {
+            "transit": 107,
+            "mjd_tcb": 57893.0137912096,
+            "residual_sigma": -2.3213744378463765,
+            "deleted_parallax_mas": 0.8934613640176099
+          },
+          {
+            "transit": 108,
+            "mjd_tcb": 57893.1899201236,
+            "residual_sigma": 4.140768828548418,
+            "deleted_parallax_mas": 0.8933068261957456
+          },
+          {
+            "transit": 109,
+            "mjd_tcb": 57893.2639487926,
+            "residual_sigma": -1.0124800572857284,
+            "deleted_parallax_mas": 0.8934495124012707
+          },
+          {
+            "transit": 110,
+            "mjd_tcb": 57893.4400855141,
+            "residual_sigma": 0.12599627892634419,
+            "deleted_parallax_mas": 0.8934201524149253
+          },
+          {
+            "transit": 111,
+            "mjd_tcb": 57893.5140953232,
+            "residual_sigma": -2.008363037138803,
+            "deleted_parallax_mas": 0.8934942936880647
+          },
+          {
+            "transit": 112,
+            "mjd_tcb": 57893.6902351754,
+            "residual_sigma": -2.180247188438511,
+            "deleted_parallax_mas": 0.8935347478797853
+          },
+          {
+            "transit": 113,
+            "mjd_tcb": 57893.7642416907,
+            "residual_sigma": -0.5416991012176249,
+            "deleted_parallax_mas": 0.8934478889324231
+          },
+          {
+            "transit": 114,
+            "mjd_tcb": 57893.9404292943,
+            "residual_sigma": 1.552624848688075,
+            "deleted_parallax_mas": 0.893321150151722
+          },
+          {
+            "transit": 115,
+            "mjd_tcb": 57894.0144058653,
+            "residual_sigma": -1.6220432627205192,
+            "deleted_parallax_mas": 0.8935079130810369
+          },
+          {
+            "transit": 116,
+            "mjd_tcb": 57894.190589874,
+            "residual_sigma": 0.849338574744618,
+            "deleted_parallax_mas": 0.8933657464336324
+          },
+          {
+            "transit": 117,
+            "mjd_tcb": 57894.2646066105,
+            "residual_sigma": -0.23064158695868864,
+            "deleted_parallax_mas": 0.8934362344197728
+          },
+          {
+            "transit": 118,
+            "mjd_tcb": 57894.4407352252,
+            "residual_sigma": 0.8775383852037039,
+            "deleted_parallax_mas": 0.8933477487678841
+          },
+          {
+            "transit": 119,
+            "mjd_tcb": 57894.5147573122,
+            "residual_sigma": -2.008586374352958,
+            "deleted_parallax_mas": 0.893565247463476
+          },
+          {
+            "transit": 120,
+            "mjd_tcb": 57894.6909387281,
+            "residual_sigma": -1.5691463268009027,
+            "deleted_parallax_mas": 0.8935804993846285
+          },
+          {
+            "transit": 121,
+            "mjd_tcb": 57894.7649233642,
+            "residual_sigma": -0.7575878548371204,
+            "deleted_parallax_mas": 0.8934861013312766
+          },
+          {
+            "transit": 122,
+            "mjd_tcb": 57895.015115681,
+            "residual_sigma": -0.6294274092881963,
+            "deleted_parallax_mas": 0.8934766994336258
+          },
+          {
+            "transit": 123,
+            "mjd_tcb": 57952.1843539451,
+            "residual_sigma": 1.2844063433250692,
+            "deleted_parallax_mas": 0.8944400736929802
+          },
+          {
+            "transit": 124,
+            "mjd_tcb": 57982.4281767099,
+            "residual_sigma": 2.32145899909211,
+            "deleted_parallax_mas": 0.8910477461302474
+          },
+          {
+            "transit": 125,
+            "mjd_tcb": 58009.1722195747,
+            "residual_sigma": 0.13358205224532949,
+            "deleted_parallax_mas": 0.8935422217336527
+          },
+          {
+            "transit": 126,
+            "mjd_tcb": 58009.2462031469,
+            "residual_sigma": -1.2215284314264079,
+            "deleted_parallax_mas": 0.8924417608408777
+          },
+          {
+            "transit": 127,
+            "mjd_tcb": 58051.3753486798,
+            "residual_sigma": 1.0404809727561384,
+            "deleted_parallax_mas": 0.892914006611633
+          },
+          {
+            "transit": 128,
+            "mjd_tcb": 58059.6298087349,
+            "residual_sigma": 2.3919663967901084,
+            "deleted_parallax_mas": 0.8942278784441524
+          },
+          {
+            "transit": 129,
+            "mjd_tcb": 58059.7038268914,
+            "residual_sigma": 0.12484933582598173,
+            "deleted_parallax_mas": 0.8934524021958536
+          },
+          {
+            "transit": 130,
+            "mjd_tcb": 58105.5582525976,
+            "residual_sigma": 1.4301972503341347,
+            "deleted_parallax_mas": 0.8928147154727054
+          },
+          {
+            "transit": 131,
+            "mjd_tcb": 58105.6322416408,
+            "residual_sigma": -0.9547585643491946,
+            "deleted_parallax_mas": 0.893749375332601
+          },
+          {
+            "transit": 132,
+            "mjd_tcb": 58116.8120981635,
+            "residual_sigma": -1.0829504062975188,
+            "deleted_parallax_mas": 0.8927924610403478
+          },
+          {
+            "transit": 133,
+            "mjd_tcb": 58116.886048772,
+            "residual_sigma": 0.23682985639291715,
+            "deleted_parallax_mas": 0.8935533404797156
+          },
+          {
+            "transit": 134,
+            "mjd_tcb": 58155.5162580185,
+            "residual_sigma": 0.6592199856552579,
+            "deleted_parallax_mas": 0.8928845738690238
+          },
+          {
+            "transit": 135,
+            "mjd_tcb": 58155.5902555452,
+            "residual_sigma": -1.738515116974007,
+            "deleted_parallax_mas": 0.8947817257808182
+          },
+          {
+            "transit": 136,
+            "mjd_tcb": 58184.3258941173,
+            "residual_sigma": 0.17198563901901698,
+            "deleted_parallax_mas": 0.8935576370114892
+          },
+          {
+            "transit": 137,
+            "mjd_tcb": 58210.9976864437,
+            "residual_sigma": 0.660754652916591,
+            "deleted_parallax_mas": 0.8928917593671651
+          },
+          {
+            "transit": 138,
+            "mjd_tcb": 58211.0716751334,
+            "residual_sigma": 0.5260082830516927,
+            "deleted_parallax_mas": 0.8931268903821385
+          },
+          {
+            "transit": 139,
+            "mjd_tcb": 58269.0627221786,
+            "residual_sigma": -1.0722320897512405,
+            "deleted_parallax_mas": 0.8932765097216744
+          },
+          {
+            "transit": 140,
+            "mjd_tcb": 58269.2389017343,
+            "residual_sigma": 0.7606914550985623,
+            "deleted_parallax_mas": 0.8935626490661698
+          },
+          {
+            "transit": 141,
+            "mjd_tcb": 58269.3128873079,
+            "residual_sigma": 0.832574876256077,
+            "deleted_parallax_mas": 0.8935342443131714
+          },
+          {
+            "transit": 142,
+            "mjd_tcb": 58269.4890639001,
+            "residual_sigma": -0.3174478015237439,
+            "deleted_parallax_mas": 0.8933726755976743
+          },
+          {
+            "transit": 143,
+            "mjd_tcb": 58269.5630619533,
+            "residual_sigma": -0.2702346824243425,
+            "deleted_parallax_mas": 0.8933971855146358
+          },
+          {
+            "transit": 144,
+            "mjd_tcb": 58269.7392165359,
+            "residual_sigma": 0.5695517734844348,
+            "deleted_parallax_mas": 0.8934866892917228
+          },
+          {
+            "transit": 145,
+            "mjd_tcb": 58269.8132310096,
+            "residual_sigma": -0.07376275618665343,
+            "deleted_parallax_mas": 0.8934181575530121
+          },
+          {
+            "transit": 146,
+            "mjd_tcb": 58269.9893952383,
+            "residual_sigma": 2.0602850279068963,
+            "deleted_parallax_mas": 0.8936539803130389
+          },
+          {
+            "transit": 147,
+            "mjd_tcb": 58280.4957489323,
+            "residual_sigma": 0.1262874428478935,
+            "deleted_parallax_mas": 0.8933754522731715
+          },
+          {
+            "transit": 148,
+            "mjd_tcb": 58280.5697592997,
+            "residual_sigma": 0.9744152582828338,
+            "deleted_parallax_mas": 0.8931248839175572
+          },
+          {
+            "transit": 149,
+            "mjd_tcb": 58280.7458948337,
+            "residual_sigma": 0.3069428506728941,
+            "deleted_parallax_mas": 0.8932852075884824
+          },
+          {
+            "transit": 150,
+            "mjd_tcb": 58280.9960861658,
+            "residual_sigma": 2.893895449681901,
+            "deleted_parallax_mas": 0.8918285516977255
+          },
+          {
+            "transit": 151,
+            "mjd_tcb": 58281.070116668,
+            "residual_sigma": -1.7886749172609966,
+            "deleted_parallax_mas": 0.8940453621727251
+          },
+          {
+            "transit": 152,
+            "mjd_tcb": 58329.2339408232,
+            "residual_sigma": -0.11561253964422707,
+            "deleted_parallax_mas": 0.893335494803222
+          },
+          {
+            "transit": 153,
+            "mjd_tcb": 58361.9698666973,
+            "residual_sigma": 1.0331949857890617,
+            "deleted_parallax_mas": 0.8924856960617392
+          },
+          {
+            "transit": 154,
+            "mjd_tcb": 58362.0438907358,
+            "residual_sigma": 0.03532889973747948,
+            "deleted_parallax_mas": 0.8933956984179464
+          },
+          {
+            "transit": 155,
+            "mjd_tcb": 58385.2180121273,
+            "residual_sigma": -2.383999964622444,
+            "deleted_parallax_mas": 0.8919698527472893
+          },
+          {
+            "transit": 156,
+            "mjd_tcb": 58429.6639670896,
+            "residual_sigma": -2.3452149446983928,
+            "deleted_parallax_mas": 0.8938902358474465
+          },
+          {
+            "transit": 157,
+            "mjd_tcb": 58429.7379674959,
+            "residual_sigma": -1.7154122105573477,
+            "deleted_parallax_mas": 0.8937016079994686
+          },
+          {
+            "transit": 158,
+            "mjd_tcb": 58429.9141329867,
+            "residual_sigma": -2.5202509053522744,
+            "deleted_parallax_mas": 0.894001921142819
+          },
+          {
+            "transit": 159,
+            "mjd_tcb": 58429.9881465547,
+            "residual_sigma": 0.48104516981760753,
+            "deleted_parallax_mas": 0.8933569865256851
+          },
+          {
+            "transit": 160,
+            "mjd_tcb": 58433.99064705,
+            "residual_sigma": 0.3414321117338202,
+            "deleted_parallax_mas": 0.8934567018291799
+          },
+          {
+            "transit": 161,
+            "mjd_tcb": 58434.1667907458,
+            "residual_sigma": -1.1013545410475858,
+            "deleted_parallax_mas": 0.8932939297638648
+          },
+          {
+            "transit": 162,
+            "mjd_tcb": 58434.2407819602,
+            "residual_sigma": -3.12004345051083,
+            "deleted_parallax_mas": 0.8930320392583554
+          },
+          {
+            "transit": 163,
+            "mjd_tcb": 58434.4169537696,
+            "residual_sigma": 0.33088727154219666,
+            "deleted_parallax_mas": 0.893484914599029
+          },
+          {
+            "transit": 164,
+            "mjd_tcb": 58434.490976293,
+            "residual_sigma": -0.11992275982556738,
+            "deleted_parallax_mas": 0.893408343977179
+          },
+          {
+            "transit": 165,
+            "mjd_tcb": 58480.3477427844,
+            "residual_sigma": 4.4451587951116585,
+            "deleted_parallax_mas": 0.8917251563196743
+          },
+          {
+            "transit": 166,
+            "mjd_tcb": 58480.4217192561,
+            "residual_sigma": 2.370659744482118,
+            "deleted_parallax_mas": 0.8925320334545814
+          },
+          {
+            "transit": 167,
+            "mjd_tcb": 58495.1739606779,
+            "residual_sigma": -0.3068000600908148,
+            "deleted_parallax_mas": 0.8932099683551618
+          },
+          {
+            "transit": 168,
+            "mjd_tcb": 58564.3678776349,
+            "residual_sigma": 1.698721316639882,
+            "deleted_parallax_mas": 0.8947733708466977
+          },
+          {
+            "transit": 169,
+            "mjd_tcb": 58564.544028295,
+            "residual_sigma": 0.8212639149287357,
+            "deleted_parallax_mas": 0.8941701809090377
+          },
+          {
+            "transit": 170,
+            "mjd_tcb": 58587.7962309764,
+            "residual_sigma": -2.8262199156832235,
+            "deleted_parallax_mas": 0.8951675351541329
+          },
+          {
+            "transit": 171,
+            "mjd_tcb": 58587.8702240338,
+            "residual_sigma": -2.908817913490753,
+            "deleted_parallax_mas": 0.89492257974427
+          },
+          {
+            "transit": 172,
+            "mjd_tcb": 58646.6127538649,
+            "residual_sigma": -2.203659902208216,
+            "deleted_parallax_mas": 0.8929124979968961
+          },
+          {
+            "transit": 173,
+            "mjd_tcb": 58646.7889655973,
+            "residual_sigma": -0.3930795364957111,
+            "deleted_parallax_mas": 0.8933145769668923
+          },
+          {
+            "transit": 174,
+            "mjd_tcb": 58646.8629463702,
+            "residual_sigma": -1.2190744954329473,
+            "deleted_parallax_mas": 0.8931477622058224
+          },
+          {
+            "transit": 175,
+            "mjd_tcb": 58647.0391283142,
+            "residual_sigma": -0.6115360885323871,
+            "deleted_parallax_mas": 0.8932830433698217
+          },
+          {
+            "transit": 176,
+            "mjd_tcb": 58717.6845058739,
+            "residual_sigma": 2.4234509126161035,
+            "deleted_parallax_mas": 0.8910723300994364
+          },
+          {
+            "transit": 177,
+            "mjd_tcb": 58751.9974654761,
+            "residual_sigma": -2.365461487964669,
+            "deleted_parallax_mas": 0.8919158412715997
+          },
+          {
+            "transit": 178,
+            "mjd_tcb": 58752.071473542,
+            "residual_sigma": 1.2868450113057583,
+            "deleted_parallax_mas": 0.893987775832474
+          },
+          {
+            "transit": 179,
+            "mjd_tcb": 58774.8489655702,
+            "residual_sigma": 1.6430477218261723,
+            "deleted_parallax_mas": 0.8928391478573101
+          },
+          {
+            "transit": 180,
+            "mjd_tcb": 58775.0251405256,
+            "residual_sigma": 0.405994298281298,
+            "deleted_parallax_mas": 0.893230616393411
+          },
+          {
+            "transit": 181,
+            "mjd_tcb": 58775.099143031,
+            "residual_sigma": -2.105067790818587,
+            "deleted_parallax_mas": 0.8942536677885676
+          },
+          {
+            "transit": 182,
+            "mjd_tcb": 58831.6083431936,
+            "residual_sigma": 0.5725524638625519,
+            "deleted_parallax_mas": 0.8936526569163278
+          },
+          {
+            "transit": 183,
+            "mjd_tcb": 58831.6823278314,
+            "residual_sigma": -2.6452409647219524,
+            "deleted_parallax_mas": 0.8923334444637104
+          },
+          {
+            "transit": 184,
+            "mjd_tcb": 58831.8585040659,
+            "residual_sigma": -1.3594655186082576,
+            "deleted_parallax_mas": 0.892789937921408
+          },
+          {
+            "transit": 185,
+            "mjd_tcb": 58849.4481835101,
+            "residual_sigma": -2.136457386910252,
+            "deleted_parallax_mas": 0.8940375241908893
+          },
+          {
+            "transit": 186,
+            "mjd_tcb": 58849.6983272401,
+            "residual_sigma": -3.8236363516543523,
+            "deleted_parallax_mas": 0.8944397747162303
+          }
+        ]
+      }
+    }
+  },
+  {
+    "turn": 4,
+    "generation": "gen-1796541208-8WEMmgtNLVmUy02UG0ns",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 11951,
+      "completion_tokens": 1801,
+      "total_tokens": 13752,
+      "cost": 0.001112436,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001112436,
+        "upstream_inference_prompt_cost": 0.000680196,
+        "upstream_inference_completions_cost": 0.00043224
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1103,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_ce7b0886673cece11daa2fe7c9dcccb8",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8966025534730019 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_ce7b0886673cece11daa2fe7c9dcccb8",
+    "result": {
+      "value": 0.003177844595186441
+    }
+  },
+  {
+    "turn": 5,
+    "generation": "gen-1796541214-PEL6ApIu6jj2dCXiU5RN",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 13771,
+      "completion_tokens": 85,
+      "total_tokens": 13856,
+      "cost": 0.000275268,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 11904,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000275268,
+        "upstream_inference_prompt_cost": 0.000254868,
+        "upstream_inference_completions_cost": 2.04e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_2729545650456c46162ae9d70c319fe6",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8910477461302474 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_2729545650456c46162ae9d70c319fe6",
+    "result": {
+      "value": -0.0023769627475680455
+    }
+  },
+  {
+    "turn": 6,
+    "generation": "gen-1796541215-qOJN5zQugHjWqH28cuPS",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 13876,
+      "completion_tokens": 45,
+      "total_tokens": 13921,
+      "cost": 0.000185952,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 13696,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000185952,
+        "upstream_inference_prompt_cost": 0.000175152,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_42ce1057aa85e2b355410b8e8dd016f1",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8910723300994364 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_42ce1057aa85e2b355410b8e8dd016f1",
+    "result": {
+      "value": -0.002352378778379016
+    }
+  },
+  {
+    "turn": 7,
+    "generation": "gen-1796541217-ImLueNhSQK7NzNIplccC",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 13940,
+      "completion_tokens": 45,
+      "total_tokens": 13985,
+      "cost": 0.000183648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 13824,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000183648,
+        "upstream_inference_prompt_cost": 0.000172848,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_e0780d0cab669a19820f540e40efffeb",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8911159150152922 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_e0780d0cab669a19820f540e40efffeb",
+    "result": {
+      "value": -0.0023087938625232507
+    }
+  },
+  {
+    "turn": 8,
+    "generation": "gen-1796541218-Du8Qb0CMIv1Ex8Ko5VGA",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14005,
+      "completion_tokens": 286,
+      "total_tokens": 14291,
+      "cost": 0.000245388,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 13824,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000245388,
+        "upstream_inference_prompt_cost": 0.000176748,
+        "upstream_inference_completions_cost": 6.864e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 114,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_d3365f686847101e6696c8323f2a4b5e",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8951675351541329 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_d3365f686847101e6696c8323f2a4b5e",
+    "result": {
+      "value": 0.0017428262763174995
+    }
+  },
+  {
+    "turn": 9,
+    "generation": "gen-1796541220-RltKxeyvtSxb5e1DbGEp",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14311,
+      "completion_tokens": 44,
+      "total_tokens": 14355,
+      "cost": 0.000199524,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 13952,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000199524,
+        "upstream_inference_prompt_cost": 0.000188964,
+        "upstream_inference_completions_cost": 1.056e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_397ac0a7230dd9578f0ef1cc14518d84",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.89492257974427 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_397ac0a7230dd9578f0ef1cc14518d84",
+    "result": {
+      "value": 0.001497870866454587
+    }
+  },
+  {
+    "turn": 10,
+    "generation": "gen-1796541221-PwHvBdp0HBaNIarlPdNE",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14374,
+      "completion_tokens": 45,
+      "total_tokens": 14419,
+      "cost": 0.000191256,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14208,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000191256,
+        "upstream_inference_prompt_cost": 0.000180456,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_b5ba2663060ea981855a230f8bb9b04e",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8918285516977255 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_b5ba2663060ea981855a230f8bb9b04e",
+    "result": {
+      "value": -0.0015961571800899854
+    }
+  },
+  {
+    "turn": 11,
+    "generation": "gen-1796541222-6majcS7u3f1bgNKCAa90",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14439,
+      "completion_tokens": 45,
+      "total_tokens": 14484,
+      "cost": 0.000189012,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14336,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000189012,
+        "upstream_inference_prompt_cost": 0.000178212,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_dbe8bb9dbb7b7459f1a55fd8daf2a9b9",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8917251563196743 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_dbe8bb9dbb7b7459f1a55fd8daf2a9b9",
+    "result": {
+      "value": -0.0016995525581411375
+    }
+  },
+  {
+    "turn": 12,
+    "generation": "gen-1796541224-HBVLdTcsyIC005kNyHvT",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14504,
+      "completion_tokens": 45,
+      "total_tokens": 14549,
+      "cost": 0.000192912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14336,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000192912,
+        "upstream_inference_prompt_cost": 0.000182112,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_eeeac1441df3144e378962a3257a0110",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8919698527472893 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_eeeac1441df3144e378962a3257a0110",
+    "result": {
+      "value": -0.0014548561305260943
+    }
+  },
+  {
+    "turn": 13,
+    "generation": "gen-1796541225-HVhHfIrmcQiLfOMusWVA",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14569,
+      "completion_tokens": 45,
+      "total_tokens": 14614,
+      "cost": 0.000190668,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14464,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000190668,
+        "upstream_inference_prompt_cost": 0.000179868,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_61ce6fbd6b016fd640351ac1b570302b",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8919158412715997 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_61ce6fbd6b016fd640351ac1b570302b",
+    "result": {
+      "value": -0.0015088676062157136
+    }
+  },
+  {
+    "turn": 14,
+    "generation": "gen-1796541226-Q2GrefZoPiOkYobmT0Tw",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14634,
+      "completion_tokens": 234,
+      "total_tokens": 14868,
+      "cost": 0.000239928,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14464,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000239928,
+        "upstream_inference_prompt_cost": 0.000183768,
+        "upstream_inference_completions_cost": 5.616e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 90,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_7ad7c6e7d2588791afe5a18c503e9cdb",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8945164305793076 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_7ad7c6e7d2588791afe5a18c503e9cdb",
+    "result": {
+      "value": 0.0010917217014921876
+    }
+  },
+  {
+    "turn": 15,
+    "generation": "gen-1796541228-3EH8TdN920Qjp50uEPR9",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14888,
+      "completion_tokens": 45,
+      "total_tokens": 14933,
+      "cost": 0.000203664,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14592,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000203664,
+        "upstream_inference_prompt_cost": 0.000192864,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_4b9df79b4c1ccb76f39d345185823de5",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8947817257808182 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_4b9df79b4c1ccb76f39d345185823de5",
+    "result": {
+      "value": 0.0013570169030027168
+    }
+  },
+  {
+    "turn": 16,
+    "generation": "gen-1796541229-4RorTKdJVnTVe9dEDkcr",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 14953,
+      "completion_tokens": 45,
+      "total_tokens": 14998,
+      "cost": 0.000195276,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14848,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000195276,
+        "upstream_inference_prompt_cost": 0.000184476,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_de0b7100273b9f2294da00140648363d",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8947733708466977 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_de0b7100273b9f2294da00140648363d",
+    "result": {
+      "value": 0.001348661968882281
+    }
+  },
+  {
+    "turn": 17,
+    "generation": "gen-1796541230-VbgmBGDlDUMzW3MkvPyV",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 15017,
+      "completion_tokens": 45,
+      "total_tokens": 15062,
+      "cost": 0.000199116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14848,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000199116,
+        "upstream_inference_prompt_cost": 0.000188316,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_13c3248d016943cfb4f9cd7ec798d13f",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8944397747162303 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_13c3248d016943cfb4f9cd7ec798d13f",
+    "result": {
+      "value": 0.0010150658384148192
+    }
+  },
+  {
+    "turn": 18,
+    "generation": "gen-1796541231-gjiiYYyEuVBnfLNM1iX2",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 15082,
+      "completion_tokens": 45,
+      "total_tokens": 15127,
+      "cost": 0.000196872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14976,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000196872,
+        "upstream_inference_prompt_cost": 0.000186072,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_48e45ea7dc91ece9729408df5bca466d",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8944400736929802 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_48e45ea7dc91ece9729408df5bca466d",
+    "result": {
+      "value": 0.001015364815164732
+    }
+  },
+  {
+    "turn": 19,
+    "generation": "gen-1796541232-vALIm9qYaFlqAxM4Qxw4",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 15146,
+      "completion_tokens": 45,
+      "total_tokens": 15191,
+      "cost": 0.000200712,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 14976,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000200712,
+        "upstream_inference_prompt_cost": 0.000189912,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_02d0d5465fc44983aaf2fb23d5004f4e",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8924417608408777 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_02d0d5465fc44983aaf2fb23d5004f4e",
+    "result": {
+      "value": -0.0009829480369377697
+    }
+  },
+  {
+    "turn": 20,
+    "generation": "gen-1796541233-rL15k4JRQ1yAPDvBKZSR",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 15211,
+      "completion_tokens": 45,
+      "total_tokens": 15256,
+      "cost": 0.000198468,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 15104,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000198468,
+        "upstream_inference_prompt_cost": 0.000187668,
+        "upstream_inference_completions_cost": 1.08e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_dfd701ed4c43db86a866ca6c98846f1e",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.8924856960617392 - 0.8934247088778154\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_dfd701ed4c43db86a866ca6c98846f1e",
+    "result": {
+      "value": -0.0009390128160762234
+    }
+  }
+]

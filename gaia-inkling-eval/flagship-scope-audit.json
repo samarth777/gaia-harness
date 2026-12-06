@@ -1,0 +1,68 @@
+{
+  "family_majority_decision_only": {
+    "double-lined": {
+      "prediction": "similar_masses",
+      "correct": 19,
+      "total": 25
+    },
+    "dark-companion": {
+      "prediction": "higher_mass_followup",
+      "correct": 20,
+      "total": 25
+    },
+    "orbit-agreement": {
+      "prediction": "period_consistent",
+      "correct": 17,
+      "total": 25
+    },
+    "alternative-fits": {
+      "prediction": "stable_within_rule",
+      "correct": 25,
+      "total": 25
+    },
+    "rv-scheduling": {
+      "prediction": "resolvable",
+      "correct": 23,
+      "total": 25
+    },
+    "scan-angle": {
+      "prediction": "retain_for_followup",
+      "correct": 18,
+      "total": 25
+    },
+    "period-search": {
+      "prediction": "insufficient_support",
+      "correct": 23,
+      "total": 25
+    },
+    "transit-influence": {
+      "prediction": "stable_within_rule",
+      "correct": 24,
+      "total": 25
+    }
+  },
+  "catalog_intersections": {
+    "BhTwoBodyOrbit": {
+      "rows": 126,
+      "distinct_sources": 126,
+      "in_harbor": 0
+    },
+    "GaiaExoplanetCandidates": {
+      "rows": 9595,
+      "distinct_sources": 9581,
+      "in_harbor": 236
+    }
+  },
+  "healpix_overlap": {
+    "3": {
+      "train_cells": 241,
+      "holdout_cells": 73,
+      "shared_cells": 54
+    },
+    "5": {
+      "train_cells": 642,
+      "holdout_cells": 146,
+      "shared_cells": 104
+    }
+  }
+}

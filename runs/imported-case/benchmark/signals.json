@@ -1,0 +1,12 @@
+{
+  "case-1": {
+    "packet": "case-1",
+    "release": "DR4",
+    "source_id": "1457486023639239296",
+    "fit": "Orbital",
+    "component": "selected catalog orbit",
+    "group": "system-gaia4",
+    "snapshot_date": "2026-12-05",
+    "holdings": {}
+  }
+}

@@ -1,0 +1,1 @@
+{"values":{"period_gap_days":21.233365136329212,"period_gap_sigma":0.5389720371948699},"decision":"period_consistent","tools":["inspect_astrometry","inspect_rv"]}

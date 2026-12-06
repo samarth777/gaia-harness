@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Produced with astropy.io.votable version 8.0.3
+     http://www.astropy.org/ -->
+<VOTABLE version="1.4" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/VOTable-1.4.xsd">
+ <RESOURCE type="results">
+  <TABLE>
+   <FIELD ID="source_id" datatype="long" name="source_id" ucd="meta.id;meta.main">
+    <DESCRIPTION>
+     Source Identifier
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="period" datatype="double" name="period" ucd="time.period" unit="d">
+    <DESCRIPTION>
+     Orbital Period
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="period_error" datatype="float" name="period_error" ucd="stat.error;time.period" unit="d">
+    <DESCRIPTION>
+     Standard error of Orbital Period
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="parallax" datatype="double" name="parallax" ucd="pos.parallax.trig" unit="mas">
+    <DESCRIPTION>
+     Parallax
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="eccentricity" datatype="double" name="eccentricity" ucd="src.orbital.eccentricity">
+    <DESCRIPTION>
+     eccentricity
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="solution_type" arraysize="*" datatype="char" name="solution_type" ucd="meta.note">
+    <DESCRIPTION>
+     NSS model adopted
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="semi_major_axis" datatype="double" name="semi_major_axis" ucd="src.orbital;phys.angSize.smajAxis" unit="mas">
+    <DESCRIPTION>
+     Angular semi-major axis of the photocentre or of the variable
+     component
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="semi_major_axis_error" datatype="float" name="semi_major_axis_error" ucd="stat.error;phys.angSize.smajAxis" unit="mas">
+    <DESCRIPTION>
+     Standard error of Angular semi-major axis of the photocentre or
+     of the variable component
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="inclination" datatype="double" name="inclination" ucd="src.orbital.inclination" unit="deg">
+    <DESCRIPTION>
+     Orbital inclination
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="arg_periastron" datatype="double" name="arg_periastron" ucd="src.orbital.periastron" unit="deg">
+    <DESCRIPTION>
+     Argument of periastron
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="pos_ascending_node" datatype="double" name="pos_ascending_node" ucd="pos.posAng;src.orbital.node" unit="deg">
+    <DESCRIPTION>
+     Position angle of the ascending node
+    </DESCRIPTION>
+   </FIELD>
+   <DATA>
+    <TABLEDATA>
+     <TR>
+      <TD>1457486023639239296</TD>
+      <TD>581.2762446903631</TD>
+      <TD>3.5428362</TD>
+      <TD>13.62234415472633</TD>
+      <TD>0.45116829915287654</TD>
+      <TD>OrbitalAlternative</TD>
+      <TD>0.26366901794000835</TD>
+      <TD>0.012985435</TD>
+      <TD>121.42754281534827</TD>
+      <TD>222.12505309782264</TD>
+      <TD>177.0296083242159</TD>
+     </TR>
+     <TR>
+      <TD>1457486023639239296</TD>
+      <TD>581.3163614846218</TD>
+      <TD>3.4441218</TD>
+      <TD>13.62243134887546</TD>
+      <TD>0.45236261569343506</TD>
+      <TD>Orbital</TD>
+      <TD>0.2639061478998981</TD>
+      <TD>0.014024547</TD>
+      <TD>121.41454811142896</TD>
+      <TD>222.15872003430806</TD>
+      <TD>177.03851906722045</TD>
+     </TR>
+    </TABLEDATA>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

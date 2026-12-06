@@ -1,0 +1,54 @@
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__2c13868a8c2066dfd50c5d9fd8128342: docker inspect returned 125
+Running healthcheck: test -S /run/gaia.sock
+Healthcheck passed
+Agent 'oracle' exposes no native web search or fetch tools for Harbor to disable; continuing. Sandbox network policy still applies.
+docker compose cp failed; retrying upload with tar stream: Docker compose command failed for environment gaia-4ee98d01c68296. Command: podman compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/tasks/gaia-4ee98d01c68296/solution/. main:/solution. Return code: 2. Stdout: [4m>>>> Executing external compose provider "/opt/homebrew/bin/podman-compose". Please see podman-compose(1) for how to disable this message. <<<<
+
+[0musage: podman-compose [-h] [-v] [--in-pod in_pod] [--pod-args pod_args]
+                      [--env-file env_file] [-f file] [--profile profile]
+                      [-p PROJECT_NAME] [--podman-path PODMAN_PATH]
+                      [--podman-args args] [--podman-pull-args args]
+                      [--podman-push-args args] [--podman-build-args args]
+                      [--podman-inspect-args args] [--podman-run-args args]
+                      [--podman-start-args args] [--podman-stop-args args]
+                      [--podman-rm-args args] [--podman-volume-args args]
+                      [--no-ansi] [--no-cleanup] [--dry-run]
+                      [--parallel PARALLEL] [--verbose]
+                      {help,version,wait,systemd,pull,push,build,up,down,ps,run,exec,start,stop,restart,logs,config,port,pause,unpause,kill,stats,images} ...
+podman-compose: error: argument command: invalid choice: 'cp' (choose from 'help', 'version', 'wait', 'systemd', 'pull', 'push', 'build', 'up', 'down', 'ps', 'run', 'exec', 'start', 'stop', 'restart', 'logs', 'config', 'port', 'pause', 'unpause', 'kill', 'stats', 'images')
+Error: executing /opt/homebrew/bin/podman-compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/tasks/gaia-4ee98d01c68296/solution/. main:/solution: exit status 2
+. Stderr: None. 
+docker compose cp failed; retrying upload with tar stream: Docker compose command failed for environment gaia-4ee98d01c68296. Command: podman compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/../gaia-podman-jobs/2026-12-06__12-26-49/gaia-4ee98d01c68296__5Asfvk6/agent/. main:/logs/agent. Return code: 2. Stdout: [4m>>>> Executing external compose provider "/opt/homebrew/bin/podman-compose". Please see podman-compose(1) for how to disable this message. <<<<
+
+[0musage: podman-compose [-h] [-v] [--in-pod in_pod] [--pod-args pod_args]
+                      [--env-file env_file] [-f file] [--profile profile]
+                      [-p PROJECT_NAME] [--podman-path PODMAN_PATH]
+                      [--podman-args args] [--podman-pull-args args]
+                      [--podman-push-args args] [--podman-build-args args]
+                      [--podman-inspect-args args] [--podman-run-args args]
+                      [--podman-start-args args] [--podman-stop-args args]
+                      [--podman-rm-args args] [--podman-volume-args args]
+                      [--no-ansi] [--no-cleanup] [--dry-run]
+                      [--parallel PARALLEL] [--verbose]
+                      {help,version,wait,systemd,pull,push,build,up,down,ps,run,exec,start,stop,restart,logs,config,port,pause,unpause,kill,stats,images} ...
+podman-compose: error: argument command: invalid choice: 'cp' (choose from 'help', 'version', 'wait', 'systemd', 'pull', 'push', 'build', 'up', 'down', 'ps', 'run', 'exec', 'start', 'stop', 'restart', 'logs', 'config', 'port', 'pause', 'unpause', 'kill', 'stats', 'images')
+Error: executing /opt/homebrew/bin/podman-compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/../gaia-podman-jobs/2026-12-06__12-26-49/gaia-4ee98d01c68296__5Asfvk6/agent/. main:/logs/agent: exit status 2
+. Stderr: None. 
+Collecting main service artifacts
+docker compose cp failed; retrying upload with tar stream: Docker compose command failed for environment gaia-4ee98d01c68296. Command: podman compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/tasks/gaia-4ee98d01c68296/tests/. main:/tests. Return code: 2. Stdout: [4m>>>> Executing external compose provider "/opt/homebrew/bin/podman-compose". Please see podman-compose(1) for how to disable this message. <<<<
+
+[0musage: podman-compose [-h] [-v] [--in-pod in_pod] [--pod-args pod_args]
+                      [--env-file env_file] [-f file] [--profile profile]
+                      [-p PROJECT_NAME] [--podman-path PODMAN_PATH]
+                      [--podman-args args] [--podman-pull-args args]
+                      [--podman-push-args args] [--podman-build-args args]
+                      [--podman-inspect-args args] [--podman-run-args args]
+                      [--podman-start-args args] [--podman-stop-args args]
+                      [--podman-rm-args args] [--podman-volume-args args]
+                      [--no-ansi] [--no-cleanup] [--dry-run]
+                      [--parallel PARALLEL] [--verbose]
+                      {help,version,wait,systemd,pull,push,build,up,down,ps,run,exec,start,stop,restart,logs,config,port,pause,unpause,kill,stats,images} ...
+podman-compose: error: argument command: invalid choice: 'cp' (choose from 'help', 'version', 'wait', 'systemd', 'pull', 'push', 'build', 'up', 'down', 'ps', 'run', 'exec', 'start', 'stop', 'restart', 'logs', 'config', 'port', 'pause', 'unpause', 'kill', 'stats', 'images')
+Error: executing /opt/homebrew/bin/podman-compose --in-pod=false --project-name gaia-4ee98d01c68296__5asfvk6__env -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmpizq5nsj3/gaia-4ee98d01c68296__5Asfvk6__env-docker-compose-resources.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp_w249g4n/docker-compose-environment.json -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmphkesdxfx/docker-compose-mounts.json -f /private/tmp/gaia-harbor-env/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /private/var/folders/9d/4_xyc2z979d3z17zq4cv3n8m0000gn/T/tmp0lsh4hxg/docker-compose-egress-control-services.json cp /Users/samarthp/Downloads/gaia-harbor-2000/tasks/gaia-4ee98d01c68296/tests/. main:/tests: exit status 2
+. Stderr: None. 

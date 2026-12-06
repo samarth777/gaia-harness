@@ -1,0 +1,19 @@
+{
+  "source_url": "https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/EpochAstrometryGoldenSample/data/region=220/sector_001/EpochAstrometryGoldenSample_220_001_005.parquet",
+  "row_group": 2,
+  "source_id": "1457486023639239296",
+  "rows": 115,
+  "sha256": "917a961d6483e16cc4d16bb4e7407882cbda79f09720125348048c823c11eb76",
+  "unique_transits": 115,
+  "retained_transits": 93,
+  "astrometry_period_days": 578.9574144977656,
+  "joint_period_days": 575.6747726467271,
+  "max_abs_binned_difference_vs_prerelease": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

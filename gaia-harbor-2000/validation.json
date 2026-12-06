@@ -1,0 +1,40 @@
+{
+  "tasks": 2000,
+  "distinct_source_ids": 2000,
+  "families": {
+    "double-lined": 250,
+    "dark-companion": 250,
+    "orbit-agreement": 250,
+    "alternative-fits": 250,
+    "rv-scheduling": 250,
+    "scan-angle": 250,
+    "period-search": 250,
+    "transit-influence": 250
+  },
+  "train": 1800,
+  "holdout": 200,
+  "native_oracle_full_credit": 2000,
+  "wrong_answer_zero": 2000,
+  "missing_evidence_zero": 2000,
+  "forged_evidence_zero": 2000,
+  "wrong_decision_partial": 2000,
+  "invalid_schema_zero": 2000,
+  "decisions": {
+    "unequal_masses": 42,
+    "similar_masses": 208,
+    "low_mass_followup": 65,
+    "higher_mass_followup": 185,
+    "investigate_period": 51,
+    "period_consistent": 199,
+    "stable_within_rule": 485,
+    "sensitive": 3,
+    "resolvable": 239,
+    "higher_precision_needed": 11,
+    "weak_orbit": 45,
+    "retain_for_followup": 194,
+    "review_scan_dependence": 11,
+    "insufficient_support": 221,
+    "retain_period_candidate": 29,
+    "review_transit": 12
+  }
+}

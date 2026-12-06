@@ -1,0 +1,964 @@
+[
+  {
+    "turn": 1,
+    "generation": "gen-1796540842-obNWX6b6jto0wWnjLVAF",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 557,
+      "completion_tokens": 42,
+      "total_tokens": 599,
+      "cost": 4.35e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 4.35e-05,
+        "upstream_inference_prompt_cost": 3.342e-05,
+        "upstream_inference_completions_cost": 1.008e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_3ae1115537f04d70960dafcb5a53e843",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"inspect_case\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_3ae1115537f04d70960dafcb5a53e843",
+    "result": {
+      "tool": "inspect_case",
+      "evidence_id": "a9205a9f4fd927ea8ebdef9e",
+      "result": {
+        "release": "DR4",
+        "family": "dark-companion",
+        "tools": [
+          "inspect_case",
+          "physics",
+          "stellar_context"
+        ],
+        "context": "Published Gaia DR4 catalog fit(s).",
+        "case": "gaia-001a8cbc6d6613"
+      }
+    }
+  },
+  {
+    "turn": 2,
+    "generation": "gen-1796540844-bApC76rEyWKdNjXHec0Z",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 721,
+      "completion_tokens": 50,
+      "total_tokens": 771,
+      "cost": 3.0684e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.0684e-05,
+        "upstream_inference_prompt_cost": 1.8684e-05,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 18,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_2afdef88963572d43dfd51df6142ce8c",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"physics\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_2afdef88963572d43dfd51df6142ce8c",
+    "result": {
+      "tool": "physics",
+      "evidence_id": "70c681fd00b7f1e538bd9db5",
+      "result": {
+        "photocentre_semimajor_au": 0.008193777120432417,
+        "photocentric_mass_function_msun": 4.0770622591946846e-07,
+        "interpretation": "Point estimate using uncorrected catalog parallax. Flux from a luminous companion can shrink the photocentre orbit. This value alone cannot determine the companion type or validate the fit."
+      }
+    }
+  },
+  {
+    "turn": 3,
+    "generation": "gen-1796540845-IzKpQrhSOKpRuEHsOafh",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 904,
+      "completion_tokens": 31,
+      "total_tokens": 935,
+      "cost": 3.7104e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 512,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.7104e-05,
+        "upstream_inference_prompt_cost": 2.9664e-05,
+        "upstream_inference_completions_cost": 7.44e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_bdab190e2b30ec119d58dbccfb3544a3",
+        "function": {
+          "name": "gaia",
+          "arguments": "{\"operation\": \"stellar_context\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_bdab190e2b30ec119d58dbccfb3544a3",
+    "result": {
+      "tool": "stellar_context",
+      "evidence_id": "a893cbfe8beba9b161873e62",
+      "result": {
+        "host_mass_msun": 0.7089948654174805
+      }
+    }
+  },
+  {
+    "turn": 4,
+    "generation": "gen-1796540846-5nu5Irzxnxr1zX1nlkDv",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 998,
+      "completion_tokens": 256,
+      "total_tokens": 1254,
+      "cost": 8.4456e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 768,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.4456e-05,
+        "upstream_inference_prompt_cost": 2.3016e-05,
+        "upstream_inference_completions_cost": 6.144e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 83,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_56fc2055a27fbecaaa04347f544fd5aa",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"f=4.0770622591946846e-07; M1=0.7089948654174805; import scipy.optimize as so; r=so.brentq(lambda x: x**3/(M1+x)**2 - f, 1e-9, 10); r\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_56fc2055a27fbecaaa04347f544fd5aa",
+    "result": {
+      "error": "invalid syntax (<unknown>, line 1)"
+    }
+  },
+  {
+    "turn": 5,
+    "generation": "gen-1796540847-pDBRCVhx1lcb6JYFIyGI",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 467,
+      "total_tokens": 1744,
+      "cost": 0.000145692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 896,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000145692,
+        "upstream_inference_prompt_cost": 3.3612e-05,
+        "upstream_inference_completions_cost": 0.00011208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 175,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_a99d1336003ec2cdbf936be112458b3b",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"f=4.0770622591946846e-07; M1=0.7089948654174805; x=0.0059; fval=x**3/(M1+x)**2; fval\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_a99d1336003ec2cdbf936be112458b3b",
+    "result": {
+      "error": "invalid syntax (<unknown>, line 1)"
+    }
+  },
+  {
+    "turn": 6,
+    "generation": "gen-1796540849-K06DLrjZk56H5eyrhPzo",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 1767,
+      "completion_tokens": 69,
+      "total_tokens": 1836,
+      "cost": 6.7284e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1152,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 6.7284e-05,
+        "upstream_inference_prompt_cost": 5.0724e-05,
+        "upstream_inference_completions_cost": 1.656e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_778a445a6c0cd9eaf22e380726855c10",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059**3/(0.7089948654174805+0.0059)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_778a445a6c0cd9eaf22e380726855c10",
+    "result": {
+      "value": 4.0185713090122124e-07
+    }
+  },
+  {
+    "turn": 7,
+    "generation": "gen-1796540850-4KQ8r8gD4SP1z62pK2vY",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 1858,
+      "completion_tokens": 400,
+      "total_tokens": 2258,
+      "cost": 0.000127608,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1664,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000127608,
+        "upstream_inference_prompt_cost": 3.1608e-05,
+        "upstream_inference_completions_cost": 9.6e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 131,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_6693cacc8033efd877fbe7b1c598e9a6",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059288**3/(0.7089948654174805+0.0059288)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_6693cacc8033efd877fbe7b1c598e9a6",
+    "result": {
+      "value": 4.0773787399980983e-07
+    }
+  },
+  {
+    "turn": 8,
+    "generation": "gen-1796540852-otTuMi9DlYX4NEs9Yk9K",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 2280,
+      "completion_tokens": 176,
+      "total_tokens": 2456,
+      "cost": 9.3024e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 1792,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 9.3024e-05,
+        "upstream_inference_prompt_cost": 5.0784e-05,
+        "upstream_inference_completions_cost": 4.224e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 57,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_1e8745e6e7df57ec8080c41577dd6f6a",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059272**3/(0.7089948654174805+0.0059272)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_1e8745e6e7df57ec8080c41577dd6f6a",
+    "result": {
+      "value": 4.0740967906650576e-07
+    }
+  },
+  {
+    "turn": 9,
+    "generation": "gen-1796540853-9Qn8M0Pw0uGFcGG2daCx",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 1460,
+      "total_tokens": 3938,
+      "cost": 0.000394632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2176,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000394632,
+        "upstream_inference_prompt_cost": 4.4232e-05,
+        "upstream_inference_completions_cost": 0.0003504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 705,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_0779ac967731e2ab75dbf832b32f6967",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059272**3\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_0779ac967731e2ab75dbf832b32f6967",
+    "result": {
+      "value": 2.0823261129164798e-07
+    }
+  },
+  {
+    "turn": 10,
+    "generation": "gen-1796540857-IV3BeuJpkyEWnTME4KL0",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 3960,
+      "completion_tokens": 167,
+      "total_tokens": 4127,
+      "cost": 0.000160944,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2432,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000160944,
+        "upstream_inference_prompt_cost": 0.000120864,
+        "upstream_inference_completions_cost": 4.008e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 53,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_e1ac73e325e6cd9b5404e3be2b4e991a",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"2.0823261129164798e-07/(0.7089948654174805+0.0059272)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_e1ac73e325e6cd9b5404e3be2b4e991a",
+    "result": {
+      "value": 4.0740967906650576e-07
+    }
+  },
+  {
+    "turn": 11,
+    "generation": "gen-1796540859-d5aziXKvzqQvTrrmbxee",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 4149,
+      "completion_tokens": 351,
+      "total_tokens": 4500,
+      "cost": 0.00014886,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 3840,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00014886,
+        "upstream_inference_prompt_cost": 6.462e-05,
+        "upstream_inference_completions_cost": 8.424e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 155,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_454ac9533339b942987abce4eb7a32da",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059288**3\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_454ac9533339b942987abce4eb7a32da",
+    "result": {
+      "value": 2.0840128897587198e-07
+    }
+  },
+  {
+    "turn": 12,
+    "generation": "gen-1796540861-EgBRkgneMkCdTYxlIvoN",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 4522,
+      "completion_tokens": 314,
+      "total_tokens": 4836,
+      "cost": 0.000150072,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4096,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000150072,
+        "upstream_inference_prompt_cost": 7.4712e-05,
+        "upstream_inference_completions_cost": 7.536e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 117,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_9d1606c488cbf2a28dd67270964c8ece",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059288**3/(0.7089948654174805+0.0059288)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_9d1606c488cbf2a28dd67270964c8ece",
+    "result": {
+      "value": 4.0773787399980983e-07
+    }
+  },
+  {
+    "turn": 13,
+    "generation": "gen-1796540862-LTklo1QEp87ybBckZ5xI",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 4858,
+      "completion_tokens": 442,
+      "total_tokens": 5300,
+      "cost": 0.00018252,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4480,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00018252,
+        "upstream_inference_prompt_cost": 7.644e-05,
+        "upstream_inference_completions_cost": 0.00010608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 207,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_b1595eace9eaff1e829077b0ce606076",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"(0.7089948654174805+0.0059288)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_b1595eace9eaff1e829077b0ce606076",
+    "result": {
+      "value": 0.5111158473739655
+    }
+  },
+  {
+    "turn": 14,
+    "generation": "gen-1796540864-Wg7aYHSJY5vaDlVekFhT",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 5319,
+      "completion_tokens": 287,
+      "total_tokens": 5606,
+      "cost": 0.000160692,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 4736,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000160692,
+        "upstream_inference_prompt_cost": 9.1812e-05,
+        "upstream_inference_completions_cost": 6.888e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_128a8d3a4e51d8b57555e68188c41c08",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"2.0840128897587198e-07/0.5111158473739655\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_128a8d3a4e51d8b57555e68188c41c08",
+    "result": {
+      "value": 4.0773787399980983e-07
+    }
+  },
+  {
+    "turn": 15,
+    "generation": "gen-1796540866-Kba80YyiC7wESYioRB7e",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 5628,
+      "completion_tokens": 243,
+      "total_tokens": 5871,
+      "cost": 0.000144096,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5248,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000144096,
+        "upstream_inference_prompt_cost": 8.5776e-05,
+        "upstream_inference_completions_cost": 5.832e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 117,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_af79cabcdfeed3cb8c15d30a1d96f370",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059272**3/(0.7089948654174805+0.0059272)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_af79cabcdfeed3cb8c15d30a1d96f370",
+    "result": {
+      "value": 4.0740967906650576e-07
+    }
+  },
+  {
+    "turn": 16,
+    "generation": "gen-1796540867-d42MDEPmhv24GgUw5564",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 5893,
+      "completion_tokens": 1724,
+      "total_tokens": 7617,
+      "cost": 0.000503148,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5504,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000503148,
+        "upstream_inference_prompt_cost": 8.9388e-05,
+        "upstream_inference_completions_cost": 0.00041376
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 792,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_ae488f64f81309625b6da58d1c8af66c",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059273**3/(0.7089948654174805+0.0059273)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_ae488f64f81309625b6da58d1c8af66c",
+    "result": {
+      "value": 4.07430186117046e-07
+    }
+  },
+  {
+    "turn": 17,
+    "generation": "gen-1796540872-54nzYXW6u63hDUTasbHp",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 7638,
+      "completion_tokens": 239,
+      "total_tokens": 7877,
+      "cost": 0.00023916,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 5760,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00023916,
+        "upstream_inference_prompt_cost": 0.0001818,
+        "upstream_inference_completions_cost": 5.736e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 113,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_1c381606871a129888db5f6625a2c22c",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059288**3\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_1c381606871a129888db5f6625a2c22c",
+    "result": {
+      "value": 2.0840128897587198e-07
+    }
+  },
+  {
+    "turn": 18,
+    "generation": "gen-1796540874-sTzFwci3boUanX01vxsX",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 7899,
+      "completion_tokens": 34,
+      "total_tokens": 7933,
+      "cost": 0.000119604,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 7552,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000119604,
+        "upstream_inference_prompt_cost": 0.000111444,
+        "upstream_inference_completions_cost": 8.16e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_1b1d47ff469117c8e9568b3c7a50db53",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059273**3\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_1b1d47ff469117c8e9568b3c7a50db53",
+    "result": {
+      "value": 2.0824315097941698e-07
+    }
+  },
+  {
+    "turn": 19,
+    "generation": "gen-1796540875-An9qpYsUrAEXnb71ETTU",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 7955,
+      "completion_tokens": 242,
+      "total_tokens": 8197,
+      "cost": 0.000160596,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 7808,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000160596,
+        "upstream_inference_prompt_cost": 0.000102516,
+        "upstream_inference_completions_cost": 5.808e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 90,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_6bceb1c46201dc335bb2f0bd9c12648b",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"(0.7089948654174805+0.0059273)**2\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_6bceb1c46201dc335bb2f0bd9c12648b",
+    "result": {
+      "value": 0.5111137026052193
+    }
+  },
+  {
+    "turn": 20,
+    "generation": "gen-1796540876-tL3PbIWAyMGOOFE8bmEr",
+    "model": "thinkingmachines/inkling-2-mini",
+    "provider": "PrimeIntellect",
+    "usage": {
+      "prompt_tokens": 8216,
+      "completion_tokens": 601,
+      "total_tokens": 8817,
+      "cost": 0.000262416,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 7808,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000262416,
+        "upstream_inference_prompt_cost": 0.000118176,
+        "upstream_inference_completions_cost": 0.00014424
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 276,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_6db9c03737d35cc7141c4c20474a3cc0",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"expression\": \"0.0059272**3\"}"
+        }
+      }
+    ]
+  },
+  {
+    "tool_call_id": "call_6db9c03737d35cc7141c4c20474a3cc0",
+    "result": {
+      "value": 2.0823261129164798e-07
+    }
+  }
+]

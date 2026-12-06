@@ -1,0 +1,1 @@
+{"values":{"harmonic_snr":0.4480311134514207,"orbital_snr":9.579435196050442},"decision":"retain_for_followup","tools":["inspect_scan_harmonic","inspect_orbital_signal"]}
