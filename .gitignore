@@ -5,3 +5,7 @@ runs/
 harbor_build/cache/
 __pycache__/
 .env
+# gaia_vetter build caches (regenerable; build/v2/id_salt.txt must stay private)
+gaia_vetter/build/
+gaia_vetter/panels/
+gaia_vetter/panels_v2/
